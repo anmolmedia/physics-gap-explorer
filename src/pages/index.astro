@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 
-const base = import.meta.env.BASE_URL;
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 const gaps = (await getCollection('gaps')).sort(
   (a, b) => a.data.difficulty - b.data.difficulty
 );
@@ -13,10 +14,11 @@ const gaps = (await getCollection('gaps')).sort(
   <p>
     Curated research gaps in condensed matter physics, with an honest
     time estimate for each. Filter by what you actually have.
+    ({gaps.length} gaps listed.)
   </p>
 
   <div class="filters">
-    <input id="search" type="search" placeholder="Search gaps..." />
+    <input id="search" type="search" placeholder="Search gaps, tags, topics..." />
     <select id="time-filter">
       <option value="">Any time budget</option>
       <option value="weekend">I have a weekend</option>
@@ -38,7 +40,7 @@ const gaps = (await getCollection('gaps')).sort(
         href={`${base}gaps/${gap.id}/`}
         data-time={gap.data.time_budget}
         data-status={gap.data.status}
-        data-text={gap.data.title.toLowerCase()}
+        data-text={`${gap.data.title} ${gap.data.tags.join(' ')}`.toLowerCase()}
       >
         <h2>{gap.data.title}</h2>
         <div class="meta">
@@ -46,6 +48,14 @@ const gaps = (await getCollection('gaps')).sort(
           <span class="badge {gap.data.status}">{gap.data.status}</span>
           <span>difficulty {gap.data.difficulty}/5</span>
         </div>
+        {gap.data.tags.length > 0 && (
+          <p class="card-tags">
+            {gap.data.tags.slice(0, 3).map((t) => <span class="tag-pill">#{t}</span>)}
+          </p>
+        )}
+        {gap.data.entry_steps.length > 0 && (
+          <p class="card-step">Start: {gap.data.entry_steps[0]}</p>
+        )}
       </a>
     ))}
   </div>

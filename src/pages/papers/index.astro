@@ -1,6 +1,29 @@
 ---
+import { getCollection } from 'astro:content';
 import { readFileSync, existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+const gaps = await getCollection('gaps');
+
+const CATEGORY_HINTS: Record<string, string[]> = {
+  'cond-mat.str-el': ['hubbard', 'many-body', 'spin', 'mott', 'superconduct', 'kitaev'],
+  'cond-mat.supr-con': ['superconduct', 'pairing', 'cuprate', 'bcs', 'gap'],
+  'cond-mat.mes-hall': ['topological', 'quantum', 'spin hall', 'majorana', 'edge state'],
+  'cond-mat.stat-mech': ['localization', 'monte carlo', 'ising', 'thermal', 'entropy'],
+  'cond-mat.mtrl-sci': ['kitaev', 'skyrmion', 'crystal', 'phonon', 'band'],
+  'cond-mat.soft': ['glass', 'polymer', 'colloid', 'active matter'],
+};
+
+const gapNeedles = gaps.map((g) => ({
+  gap: g,
+  needles: [
+    ...g.data.tags,
+    ...g.data.title.toLowerCase().split(/\s+/).filter((w) => w.length > 4),
+  ].map((s) => s.replace(/-/g, ' ').toLowerCase()),
+}));
 
 let papers: any[] = [];
 const path = 'src/data/papers.json';
@@ -12,12 +35,37 @@ if (existsSync(path)) {
   }
 }
 const shown = papers.slice(0, 100);
+
+function relatedGaps(paper: any) {
+  const haystack = `${paper.title} ${paper.abstract}`.toLowerCase();
+  const hits: any[] = [];
+
+  for (const { gap, needles } of gapNeedles) {
+    if (needles.some((n) => n.length > 3 && haystack.includes(n))) {
+      hits.push(gap);
+    }
+  }
+
+  if (hits.length === 0) {
+    for (const cat of paper.categories ?? []) {
+      const hints = CATEGORY_HINTS[cat] ?? [];
+      if (hints.some((h) => haystack.includes(h))) {
+        for (const { gap, needles } of gapNeedles) {
+          if (needles.some((n) => hints.includes(n))) hits.push(gap);
+        }
+      }
+    }
+  }
+
+  return [...new Map(hits.map((g) => [g.id, g])).values()].slice(0, 3);
+}
 ---
 
 <Base title="Recent papers">
   <h1>Recent condensed matter papers</h1>
   <p>
     {papers.length} papers ingested from arXiv. Showing the most recent {shown.length}.
+    Papers are matched to research gaps by keywords and arXiv categories.
   </p>
 
   {shown.length === 0 && (
@@ -27,22 +75,36 @@ const shown = papers.slice(0, 100);
   )}
 
   <div class="paper-list">
-    {shown.map((p) => (
-      <article class="paper-card">
-        <h3>
-          <a href={p.url} target="_blank" rel="noopener">{p.title}</a>
-        </h3>
-        <p class="meta">
-          {p.authors.slice(0, 3).join(', ')}
-          {p.authors.length > 3 ? ' et al.' : ''}
-          · {p.published.slice(0, 10)}
-          · {p.arxiv_id}
-        </p>
-        <details>
-          <summary>Abstract</summary>
-          <p>{p.abstract}</p>
-        </details>
-      </article>
-    ))}
+    {shown.map((p) => {
+      const related = relatedGaps(p);
+      return (
+        <article class="paper-card">
+          <h3>
+            <a href={p.url} target="_blank" rel="noopener">{p.title}</a>
+          </h3>
+          <p class="meta">
+            {p.authors.slice(0, 3).join(', ')}
+            {p.authors.length > 3 ? ' et al.' : ''}
+            · {p.published.slice(0, 10)}
+            · <a href={p.url} target="_blank" rel="noopener">{p.arxiv_id}</a>
+          </p>
+          {related.length > 0 && (
+            <p class="related-gaps">
+              <strong>Related gaps:</strong>{' '}
+              {related.map((g, i) => (
+                <>
+                  <a href={`${base}gaps/${g.id}/`}>{g.data.title}</a>
+                  {i < related.length - 1 ? ' · ' : ''}
+                </>
+              ))}
+            </p>
+          )}
+          <details>
+            <summary>Abstract</summary>
+            <p>{p.abstract}</p>
+          </details>
+        </article>
+      );
+    })}
   </div>
 </Base>

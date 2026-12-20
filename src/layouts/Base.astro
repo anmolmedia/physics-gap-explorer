@@ -22,13 +22,17 @@ const { title } = Astro.props;
       <nav>
         <a href={base}>Gaps</a>
         <a href={`${base}papers/`}>Recent papers</a>
+        <a href={`${base}contribute/`}>Contribute</a>
       </nav>
     </header>
     <main>
       <slot />
     </main>
     <footer>
-      <p>Curated by undergraduates · <a href="https://github.com/anmolmedia/physics-gap-explorer">contribute on GitHub</a></p>
+      <p>
+        Curated by undergraduates ·
+        <a href="https://github.com/anmolmedia/physics-gap-explorer">contribute on GitHub</a>
+      </p>
     </footer>
   </body>
 </html>
