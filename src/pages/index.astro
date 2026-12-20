@@ -1,18 +1,19 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import fieldsData from '../data/fields.json';
 
 const rawBase = import.meta.env.BASE_URL;
 const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const fields = fieldsData as any[];
+
 const gaps = (await getCollection('gaps')).sort(
   (a, b) => a.data.difficulty - b.data.difficulty
 );
 
 const tagCounts = new Map<string, number>();
 for (const g of gaps) {
-  for (const t of g.data.tags) {
-    tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
-  }
+  for (const t of g.data.tags) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
 }
 const allTags = [...tagCounts.entries()].sort(
   (a, b) => b[1] - a[1] || a[0].localeCompare(b[0])
@@ -26,7 +27,20 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
   <p>
     Curated research gaps in condensed matter and nuclear physics, with an honest
     time estimate for each. {gaps.length} gaps ({verifiedCount} curator-verified).
-    Filter by field, time budget, status, or subfield tag.
+  </p>
+
+  <div class="field-cards">
+    {fields.map((f) => (
+      <a class="field-card" href={`${base}fields/${f.slug}/`}>
+        <h3>{f.name}</h3>
+        <p>{f.tagline}</p>
+      </a>
+    ))}
+  </div>
+
+  <h2>All gaps</h2>
+  <p style="color:var(--muted);font-size:0.9rem;">
+    Or filter by field, time budget, status, tag, or search.
   </p>
 
   <div class="filters">
@@ -209,6 +223,13 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
       pagefind = null;
     }
   })();
+
+  const params = new URLSearchParams(window.location.search);
+  const qField = params.get('field');
+  const qTag = params.get('tag');
+  if (qField) fieldFilter.value = qField;
+  if (qTag) setActiveTag(qTag);
+  applyFilters();
 
   search.addEventListener('input', () => {
     window.clearTimeout(debounceId);

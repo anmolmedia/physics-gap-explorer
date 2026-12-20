@@ -282,3 +282,22 @@ footer a { color: var(--accent); }
   border-color: #c0c0f0;
   color: #3a3a8a;
 }
+
+.field-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+.field-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s;
+}
+.field-card:hover { border-color: var(--accent); }
+.field-card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.field-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }

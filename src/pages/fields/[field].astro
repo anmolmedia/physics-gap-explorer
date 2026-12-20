@@ -1,0 +1,163 @@
+---
+import { getCollection } from 'astro:content';
+import { readFileSync, existsSync } from 'node:fs';
+import Base from '../../layouts/Base.astro';
+import fieldsData from '../../data/fields.json';
+import { tools, gapsUsingTool, type GapLike, type PaperLike } from '../../lib/match';
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const fields = fieldsData as any[];
+
+export async function getStaticPaths() {
+  return fields.map((f) => ({
+    params: { field: f.slug },
+    props: { field: f },
+  }));
+}
+
+const { field } = Astro.props;
+const allGaps = await getCollection('gaps');
+const fieldGaps = allGaps.filter((g) => g.data.field === field.slug);
+const sortedGaps = [...fieldGaps].sort((a, b) => a.data.difficulty - b.data.difficulty);
+const startingGaps = sortedGaps.filter((g) => g.data.difficulty <= 2).slice(0, 4);
+
+const tagCounts = new Map<string, number>();
+for (const g of sortedGaps) {
+  for (const t of g.data.tags) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
+}
+const subfields = [...tagCounts.entries()]
+  .filter(([, c]) => c >= 2)
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 12);
+
+const gapLikes: GapLike[] = sortedGaps.map((g) => ({
+  id: g.id,
+  data: { title: g.data.title, tags: g.data.tags, entry_steps: g.data.entry_steps },
+}));
+const fieldTools = tools
+  .map((t) => ({ tool: t, using: gapsUsingTool(t, gapLikes) }))
+  .filter((r) => r.using.length > 0)
+  .sort((a, b) => b.using.length - a.using.length)
+  .slice(0, 8);
+
+let papers: PaperLike[] = [];
+const papersPath = 'src/data/papers.json';
+if (existsSync(papersPath)) {
+  try { papers = JSON.parse(readFileSync(papersPath, 'utf-8')); } catch { papers = []; }
+}
+const fieldPapers = papers
+  .filter((p) => (p.categories || []).some((c) => field.arxiv_categories.includes(c)))
+  .slice(0, 10);
+---
+
+<Base title={field.name}>
+  <p><a href={base}>← All fields</a></p>
+
+  <h1>{field.name}</h1>
+  <p style="font-size:1.05rem;color:var(--muted);">{field.tagline}</p>
+  <p>{field.description}</p>
+
+  <p>
+    <strong>{fieldGaps.length} gaps</strong> in this field.
+    <a href={`${base}?field=${field.slug}`}>Filter the full list</a>.
+  </p>
+
+  {startingGaps.length > 0 && (
+    <section>
+      <h2>Start here</h2>
+      <p style="color:var(--muted);font-size:0.9rem;">
+        The most accessible gaps in this field — difficulty 1–2, ideal for a first project.
+      </p>
+      <div class="gap-grid">
+        {startingGaps.map((gap) => (
+          <a class="gap-card" href={`${base}gaps/${gap.id}/`}>
+            <h2>{gap.data.title}</h2>
+            <div class="meta">
+              <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
+              <span class="badge {gap.data.status}">{gap.data.status}</span>
+              <span>difficulty {gap.data.difficulty}/5</span>
+            </div>
+            {gap.data.entry_steps.length > 0 && (
+              <p class="card-step">Start: {gap.data.entry_steps[0]}</p>
+            )}
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {subfields.length > 0 && (
+    <section>
+      <h2>Subfields</h2>
+      <p style="color:var(--muted);font-size:0.9rem;">
+        Common tags in this field. Click one to filter the full list.
+      </p>
+      <p>
+        {subfields.map(([tag, count]) => (
+          <a class="tag-pill" href={`${base}?field=${field.slug}&tag=${tag}`}>
+            #{tag} <span style="opacity:0.6;">{count}</span>
+          </a>
+        ))}
+      </p>
+    </section>
+  )}
+
+  {fieldTools.length > 0 && (
+    <section>
+      <h2>Tools you'll use</h2>
+      <ul>
+        {fieldTools.map(({ tool, using }) => (
+          <li>
+            <a href={tool.url} target="_blank" rel="noopener">{tool.name} ↗</a>
+            <span class="meta"> · used in {using.length} gap{using.length > 1 ? 's' : ''}</span>
+          </li>
+        ))}
+      </ul>
+      <p><a href={`${base}tools/`}>See all tools →</a></p>
+    </section>
+  )}
+
+  <section>
+    <h2>All gaps in {field.name}</h2>
+    <div class="gap-grid">
+      {sortedGaps.map((gap) => (
+        <a class="gap-card" href={`${base}gaps/${gap.id}/`}>
+          <h2>{gap.data.title}</h2>
+          <div class="meta">
+            <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
+            <span class="badge {gap.data.status}">{gap.data.status}</span>
+            {gap.data.verified && <span class="badge verified">verified</span>}
+            <span>difficulty {gap.data.difficulty}/5</span>
+          </div>
+          {gap.data.tags.length > 0 && (
+            <p class="card-tags">
+              {gap.data.tags.slice(0, 3).map((t) => <span class="tag-pill">#{t}</span>)}
+            </p>
+          )}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {fieldPapers.length > 0 && (
+    <section>
+      <h2>Recent papers in this field</h2>
+      <ul>
+        {fieldPapers.map((p) => (
+          <li style="margin-bottom:0.5rem;">
+            <a href={p.url} target="_blank" rel="noopener">{p.title}</a>
+            <span class="meta"> · {p.published.slice(0, 10)} · {p.arxiv_id}</span>
+          </li>
+        ))}
+      </ul>
+      <p><a href={`${base}papers/`}>See all recent papers →</a></p>
+    </section>
+  )}
+
+  <section>
+    <p>
+      <a href={`${base}contribute/`}>Contribute a gap in {field.name} →</a>
+    </p>
+  </section>
+</Base>

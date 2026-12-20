@@ -10,6 +10,7 @@
   { "name": "NuShellX", "slug": "nushellx", "url": "https://nushellx.msu.edu/", "category": "nuclear shell model" },
   { "name": "TALYS", "slug": "talys", "url": "https://talys.eu/", "category": "nuclear reactions" },
   { "name": "pynucastro", "slug": "pynucastro", "url": "https://pynucastro.github.io/pynucastro/", "category": "nuclear astrophysics" },
+  { "name": "GENIE", "slug": "genie", "url": "https://genie.hepforge.org/", "category": "neutrino generator" },
   { "name": "Python", "slug": "python", "url": "https://www.python.org/", "category": "language" },
   { "name": "NumPy", "slug": "numpy", "url": "https://numpy.org/", "category": "library" },
   { "name": "PyTorch", "slug": "pytorch", "url": "https://pytorch.org/", "category": "machine learning" },

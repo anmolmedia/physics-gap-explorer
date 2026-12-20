@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "condensed-matter",
+    "name": "Condensed Matter Physics",
+    "tagline": "Collective behavior of electrons, spins, and atoms in solids and liquids",
+    "description": "Condensed matter physics studies how large numbers of interacting particles — typically electrons in solids — produce collective phases like superconductors, magnets, and topological insulators. Most gaps here can be attacked computationally: tight-binding models, exact diagonalization, and Monte Carlo run on a laptop, so an undergraduate can make a real contribution without a lab.",
+    "arxiv_categories": [
+      "cond-mat.str-el",
+      "cond-mat.mes-hall",
+      "cond-mat.supr-con",
+      "cond-mat.stat-mech",
+      "cond-mat.mtrl-sci",
+      "cond-mat.soft"
+    ]
+  },
+  {
+    "slug": "nuclear-physics",
+    "name": "Nuclear Physics",
+    "tagline": "Structure and reactions of atomic nuclei, from light halos to neutron stars",
+    "description": "Nuclear physics spans nuclear structure (how protons and neutrons bind into nuclei), nuclear reactions (fission, fusion, decays), and nuclear astrophysics (how elements form in stars and mergers). Computational entry points include shell-model diagonalization, reaction codes like TALYS, detector simulation with Geant4, and astrophysical networks like pynucastro.",
+    "arxiv_categories": ["nucl-th", "nucl-ex"]
+  }
+]
