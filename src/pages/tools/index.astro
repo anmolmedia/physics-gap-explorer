@@ -1,0 +1,69 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { tools, gapsUsingTool, type GapLike } from '../../lib/match';
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+const gaps = await getCollection('gaps');
+const gapLikes: GapLike[] = gaps.map((g) => ({
+  id: g.id,
+  data: {
+    title: g.data.title,
+    tags: g.data.tags,
+    entry_steps: g.data.entry_steps,
+  },
+}));
+
+const rows = tools
+  .map((tool) => ({
+    tool,
+    using: gapsUsingTool(tool, gapLikes),
+  }))
+  .filter((r) => r.using.length > 0)
+  .sort((a, b) => b.using.length - a.using.length || a.tool.name.localeCompare(b.tool.name));
+---
+
+<Base title="Tools">
+  <h1>Tools used in these gaps</h1>
+  <p>
+    Every computational tool that appears in at least one gap's entry steps.
+    Click the tool name to install it; click a gap to jump back to that entry.
+  </p>
+
+  {rows.length === 0 && (
+    <p style="color:var(--muted);">No tools referenced yet.</p>
+  )}
+
+  <table class="tools-table">
+    {rows.length > 0 && (
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>Category</th>
+          <th>Used in</th>
+        </tr>
+      </thead>
+    )}
+    <tbody>
+      {rows.map(({ tool, using }) => (
+        <tr id={tool.slug}>
+          <td>
+            <a href={tool.url} target="_blank" rel="noopener">{tool.name} ↗</a>
+          </td>
+          <td style="color:var(--muted);font-size:0.85rem;">{tool.category}</td>
+          <td>
+            {using.length} gap{using.length > 1 ? 's' : ''}:{' '}
+            {using.map((g, i) => (
+              <>
+                <a href={`${base}gaps/${g.id}/`}>{g.data.title}</a>
+                {i < using.length - 1 ? ', ' : ''}
+              </>
+            ))}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</Base>

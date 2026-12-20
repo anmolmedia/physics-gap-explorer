@@ -1,6 +1,8 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { readFileSync, existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
+import { papersForGap, linkTools, type PaperLike } from '../../lib/match';
 
 const rawBase = import.meta.env.BASE_URL;
 const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
@@ -15,6 +17,36 @@ export async function getStaticPaths() {
 
 const { gap } = Astro.props;
 const { Content } = await render(gap);
+
+const allGaps = await getCollection('gaps');
+const myTags = new Set(gap.data.tags);
+const related = allGaps
+  .filter((g) => g.id !== gap.id)
+  .map((g) => ({
+    gap: g,
+    shared: g.data.tags.filter((t) => myTags.has(t)).length,
+  }))
+  .filter((x) => x.shared > 0)
+  .sort((a, b) => b.shared - a.shared || a.gap.data.difficulty - b.gap.data.difficulty)
+  .slice(0, 4);
+
+let papers: PaperLike[] = [];
+const papersPath = 'src/data/papers.json';
+if (existsSync(papersPath)) {
+  try {
+    papers = JSON.parse(readFileSync(papersPath, 'utf-8'));
+  } catch {
+    papers = [];
+  }
+}
+const recentMatches = papersForGap(
+  {
+    id: gap.id,
+    data: { title: gap.data.title, tags: gap.data.tags, entry_steps: gap.data.entry_steps },
+  },
+  papers,
+  5
+);
 ---
 
 <Base title={gap.data.title}>
@@ -33,7 +65,9 @@ const { Content } = await render(gap);
   <section>
     <h2>What an undergraduate can do</h2>
     <ol>
-      {gap.data.entry_steps.map((step) => <li>{step}</li>)}
+      {gap.data.entry_steps.map((step) => (
+        <li><Fragment set:html={linkTools(step, base)} /></li>
+      ))}
     </ol>
   </section>
 
@@ -52,10 +86,44 @@ const { Content } = await render(gap);
     </ul>
   </section>
 
+  {recentMatches.length > 0 && (
+    <section>
+      <h2>Recent papers on this topic</h2>
+      <p style="color:var(--muted);font-size:0.9rem;">
+        From the ingested arXiv feed — matched by keywords in title and abstract.
+      </p>
+      <ul>
+        {recentMatches.map((p) => (
+          <li style="margin-bottom:0.5rem;">
+            <a href={p.url} target="_blank" rel="noopener">{p.title}</a>
+            <span class="meta"> · {p.published.slice(0, 10)} · {p.arxiv_id}</span>
+          </li>
+        ))}
+      </ul>
+      <p>
+        <a href={`${base}papers/`}>See all recent papers →</a>
+      </p>
+    </section>
+  )}
+
   {gap.data.tags.length > 0 && (
     <section>
       <h2>Tags</h2>
       <p>{gap.data.tags.map((t) => <span class="tag-pill">#{t}</span>)}</p>
+    </section>
+  )}
+
+  {related.length > 0 && (
+    <section>
+      <h2>Related gaps</h2>
+      <ul>
+        {related.map(({ gap: g, shared }) => (
+          <li>
+            <a href={`${base}gaps/${g.id}/`}>{g.data.title}</a>
+            <span class="meta"> · {shared} shared tag{shared > 1 ? 's' : ''} · {g.data.time_budget}</span>
+          </li>
+        ))}
+      </ul>
     </section>
   )}
 </Base>

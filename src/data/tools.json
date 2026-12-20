@@ -1,0 +1,13 @@
+[
+  { "name": "QuSpin", "slug": "quspin", "url": "https://quspin.github.io/QuSpin/", "category": "exact diagonalization" },
+  { "name": "NetKet", "slug": "netket", "url": "https://netket.readthedocs.io/", "category": "neural-network states" },
+  { "name": "Kwant", "slug": "kwant", "url": "https://kwant-project.org/", "category": "quantum transport" },
+  { "name": "MuMax3", "slug": "mumax3", "url": "https://mumax.github.io/", "category": "micromagnetics" },
+  { "name": "LAMMPS", "slug": "lammps", "url": "https://www.lammps.org/", "category": "molecular dynamics" },
+  { "name": "ALF", "slug": "alf", "url": "https://alf.physik.uni-wuerzburg.de/", "category": "quantum Monte Carlo" },
+  { "name": "Python", "slug": "python", "url": "https://www.python.org/", "category": "language" },
+  { "name": "NumPy", "slug": "numpy", "url": "https://numpy.org/", "category": "library" },
+  { "name": "PyTorch", "slug": "pytorch", "url": "https://pytorch.org/", "category": "machine learning" },
+  { "name": "scikit-learn", "slug": "scikit-learn", "url": "https://scikit-learn.org/", "category": "machine learning" },
+  { "name": "Materials Project", "slug": "materials-project", "url": "https://materialsproject.org/", "category": "materials database" }
+]
