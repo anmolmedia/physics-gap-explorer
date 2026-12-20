@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
-const base = import.meta.env.BASE_URL;
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 interface Props { title: string; }
 const { title } = Astro.props;
 ---
@@ -27,7 +28,7 @@ const { title } = Astro.props;
       <slot />
     </main>
     <footer>
-      <p>Curated by undergraduates · <a href="https://github.com">contribute on GitHub</a></p>
+      <p>Curated by undergraduates · <a href="https://github.com/anmolmedia/physics-gap-explorer">contribute on GitHub</a></p>
     </footer>
   </body>
 </html>
