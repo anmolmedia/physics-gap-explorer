@@ -3,6 +3,7 @@ exclude_selectors:
   - ".site-header"
   - "footer"
   - ".filters"
+  - ".tag-filter-bar"
   - "#gap-grid"
   - ".paper-list"
   - ".gap-form"

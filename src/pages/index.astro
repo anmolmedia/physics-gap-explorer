@@ -7,13 +7,23 @@ const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 const gaps = (await getCollection('gaps')).sort(
   (a, b) => a.data.difficulty - b.data.difficulty
 );
+
+const tagCounts = new Map<string, number>();
+for (const g of gaps) {
+  for (const t of g.data.tags) {
+    tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
+  }
+}
+const allTags = [...tagCounts.entries()].sort(
+  (a, b) => b[1] - a[1] || a[0].localeCompare(b[0])
+);
 ---
 
 <Base title="Physics Gap Explorer">
   <h1>Physics Gap Explorer</h1>
   <p>
     Curated research gaps in condensed matter physics, with an honest
-    time estimate for each. Filter by what you actually have.
+    time estimate for each. Filter by time budget, status, or subfield tag.
     ({gaps.length} gaps listed.)
   </p>
 
@@ -37,6 +47,16 @@ const gaps = (await getCollection('gaps')).sort(
     </select>
   </div>
 
+  {allTags.length > 0 && (
+    <div class="tag-filter-bar" aria-label="Filter by tag">
+      {allTags.map(([tag, count]) => (
+        <button type="button" class="tag-filter-pill" data-tag={tag}>
+          #{tag} <span class="count">{count}</span>
+        </button>
+      ))}
+    </div>
+  )}
+
   <div id="gap-grid" class="gap-grid">
     {gaps.map((gap) => (
       <a
@@ -45,6 +65,7 @@ const gaps = (await getCollection('gaps')).sort(
         data-id={gap.id}
         data-time={gap.data.time_budget}
         data-status={gap.data.status}
+        data-tags={gap.data.tags.join(',')}
         data-text={`${gap.data.title} ${gap.data.tags.join(' ')}`.toLowerCase()}
       >
         <h2>{gap.data.title}</h2>
@@ -76,7 +97,9 @@ const gaps = (await getCollection('gaps')).sort(
   const statusFilter = document.getElementById('status-filter') as HTMLSelectElement;
   const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>('.gap-card'));
   const empty = document.getElementById('empty')!;
+  const tagPills = Array.from(document.querySelectorAll<HTMLButtonElement>('.tag-filter-pill'));
 
+  let activeTag: string | null = null;
   let pagefind: any = null;
   let fullTextIds: Set<string> | null = null;
   let token = 0;
@@ -97,13 +120,31 @@ const gaps = (await getCollection('gaps')).sort(
       }
       const okTime = !t || card.dataset.time === t;
       const okStatus = !s || card.dataset.status === s;
-      const visible = okText && okTime && okStatus;
+      const tags = (card.dataset.tags || '').split(',').filter(Boolean);
+      const okTag = !activeTag || tags.includes(activeTag);
+
+      const visible = okText && okTime && okStatus && okTag;
       card.style.display = visible ? '' : 'none';
       if (visible) shown++;
     }
 
     empty.style.display = shown === 0 ? 'block' : 'none';
   }
+
+  function setActiveTag(tag: string | null) {
+    activeTag = tag;
+    tagPills.forEach((pill) => {
+      pill.classList.toggle('active', pill.dataset.tag === activeTag);
+    });
+    applyFilters();
+  }
+
+  tagPills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      const tag = pill.dataset.tag || null;
+      setActiveTag(activeTag === tag ? null : tag);
+    });
+  });
 
   async function runSearch(q: string) {
     const my = ++token;
