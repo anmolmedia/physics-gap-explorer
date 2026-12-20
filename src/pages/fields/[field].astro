@@ -7,9 +7,9 @@ import { tools, gapsUsingTool, type GapLike, type PaperLike } from '../../lib/ma
 
 const rawBase = import.meta.env.BASE_URL;
 const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
-const fields = fieldsData as any[];
 
 export async function getStaticPaths() {
+  const fields = fieldsData as any[];
   return fields.map((f) => ({
     params: { field: f.slug },
     props: { field: f },
