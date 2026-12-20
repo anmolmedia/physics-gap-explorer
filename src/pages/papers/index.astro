@@ -1,0 +1,48 @@
+---
+import { readFileSync, existsSync } from 'node:fs';
+import Base from '../../layouts/Base.astro';
+
+let papers: any[] = [];
+const path = 'src/data/papers.json';
+if (existsSync(path)) {
+  try {
+    papers = JSON.parse(readFileSync(path, 'utf-8'));
+  } catch {
+    papers = [];
+  }
+}
+const shown = papers.slice(0, 100);
+---
+
+<Base title="Recent papers">
+  <h1>Recent condensed matter papers</h1>
+  <p>
+    {papers.length} papers ingested from arXiv. Showing the most recent {shown.length}.
+  </p>
+
+  {shown.length === 0 && (
+    <p style="color:var(--muted);">
+      No papers ingested yet. The daily workflow will populate this page.
+    </p>
+  )}
+
+  <div class="paper-list">
+    {shown.map((p) => (
+      <article class="paper-card">
+        <h3>
+          <a href={p.url} target="_blank" rel="noopener">{p.title}</a>
+        </h3>
+        <p class="meta">
+          {p.authors.slice(0, 3).join(', ')}
+          {p.authors.length > 3 ? ' et al.' : ''}
+          · {p.published.slice(0, 10)}
+          · {p.arxiv_id}
+        </p>
+        <details>
+          <summary>Abstract</summary>
+          <p>{p.abstract}</p>
+        </details>
+      </article>
+    ))}
+  </div>
+</Base>

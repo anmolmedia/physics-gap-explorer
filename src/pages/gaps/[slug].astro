@@ -1,0 +1,60 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL;
+
+export async function getStaticPaths() {
+  const gaps = await getCollection('gaps');
+  return gaps.map((gap) => ({
+    params: { slug: gap.id },
+    props: { gap },
+  }));
+}
+
+const { gap } = Astro.props;
+const { Content } = await render(gap);
+---
+
+<Base title={gap.data.title}>
+  <p><a href={base}>← All gaps</a></p>
+
+  <h1>{gap.data.title}</h1>
+
+  <div class="meta" style="margin-bottom:1.5rem;">
+    <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
+    <span class="badge {gap.data.status}">{gap.data.status}</span>
+    <span>difficulty {gap.data.difficulty}/5</span>
+  </div>
+
+  <article><Content /></article>
+
+  <section>
+    <h2>What an undergraduate can do</h2>
+    <ol>
+      {gap.data.entry_steps.map((step) => <li>{step}</li>)}
+    </ol>
+  </section>
+
+  <section>
+    <h2>Evidence</h2>
+    <ul>
+      {gap.data.evidence_papers.map((p) => (
+        <li>
+          {p.arxiv ? (
+            <a href={`https://arxiv.org/abs/${p.arxiv}`} target="_blank" rel="noopener">
+              {p.title}
+            </a>
+          ) : (<span>{p.title}</span>)}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {gap.data.tags.length > 0 && (
+    <section>
+      <h2>Tags</h2>
+      <p>{gap.data.tags.map((t) => <span class="badge">{t}</span>)}</p>
+    </section>
+  )}
+</Base>

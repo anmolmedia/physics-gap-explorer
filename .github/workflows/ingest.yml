@@ -1,0 +1,33 @@
+name: Ingest arXiv papers
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # daily at 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch arXiv papers
+        run: python scripts/fetch_arxiv.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "gap-bot"
+          git config user.email "gap-bot@users.noreply.github.com"
+          git add src/data/papers.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: ingest new arXiv papers"
+            git push
+          fi
