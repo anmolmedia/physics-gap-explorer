@@ -18,7 +18,11 @@ const gaps = (await getCollection('gaps')).sort(
   </p>
 
   <div class="filters">
-    <input id="search" type="search" placeholder="Search gaps, tags, topics..." />
+    <input
+      id="search"
+      type="search"
+      placeholder="Search titles, tags, and full gap text..."
+    />
     <select id="time-filter">
       <option value="">Any time budget</option>
       <option value="weekend">I have a weekend</option>
@@ -38,6 +42,7 @@ const gaps = (await getCollection('gaps')).sort(
       <a
         class="gap-card"
         href={`${base}gaps/${gap.id}/`}
+        data-id={gap.id}
         data-time={gap.data.time_budget}
         data-status={gap.data.status}
         data-text={`${gap.data.title} ${gap.data.tags.join(' ')}`.toLowerCase()}
@@ -61,7 +66,7 @@ const gaps = (await getCollection('gaps')).sort(
   </div>
 
   <p id="empty" style="display:none;color:var(--muted);margin-top:2rem;">
-    No gaps match your filters yet.
+    No gaps match your filters or search yet.
   </p>
 </Base>
 
@@ -72,23 +77,80 @@ const gaps = (await getCollection('gaps')).sort(
   const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>('.gap-card'));
   const empty = document.getElementById('empty')!;
 
-  function apply() {
+  let pagefind: any = null;
+  let fullTextIds: Set<string> | null = null;
+  let token = 0;
+  let debounceId: number | undefined;
+
+  function applyFilters() {
     const q = search.value.trim().toLowerCase();
     const t = timeFilter.value;
     const s = statusFilter.value;
     let shown = 0;
+
     for (const card of cards) {
-      const okText = !q || card.dataset.text!.includes(q);
+      let okText: boolean;
+      if (q && fullTextIds) {
+        okText = fullTextIds.has(card.dataset.id || '');
+      } else {
+        okText = !q || (card.dataset.text || '').includes(q);
+      }
       const okTime = !t || card.dataset.time === t;
       const okStatus = !s || card.dataset.status === s;
       const visible = okText && okTime && okStatus;
       card.style.display = visible ? '' : 'none';
       if (visible) shown++;
     }
+
     empty.style.display = shown === 0 ? 'block' : 'none';
   }
 
-  search.addEventListener('input', apply);
-  timeFilter.addEventListener('change', apply);
-  statusFilter.addEventListener('change', apply);
+  async function runSearch(q: string) {
+    const my = ++token;
+
+    if (!q || !pagefind) {
+      fullTextIds = null;
+      applyFilters();
+      return;
+    }
+
+    try {
+      const res = await pagefind.search(q);
+      const results = (res?.results || []).slice(0, 100);
+      const datas = await Promise.all(results.map((r: any) => r.data()));
+      if (my !== token) return;
+
+      const ids = new Set<string>();
+      for (const d of datas) {
+        const m = String(d.url || '').match(/\/gaps\/([^/]+)\/?$/);
+        if (m) ids.add(m[1]);
+      }
+
+      fullTextIds = ids;
+      applyFilters();
+    } catch {
+      fullTextIds = null;
+      applyFilters();
+    }
+  }
+
+  (async () => {
+    try {
+      const baseMeta =
+        document.querySelector('meta[name="app-base"]')?.getAttribute('content') || '/';
+      const mod = await import(/* @vite-ignore */ `${baseMeta}pagefind/pagefind.js`);
+      pagefind = mod;
+      if (search.value.trim()) runSearch(search.value.trim());
+    } catch {
+      pagefind = null;
+    }
+  })();
+
+  search.addEventListener('input', () => {
+    window.clearTimeout(debounceId);
+    debounceId = window.setTimeout(() => runSearch(search.value.trim()), 150);
+  });
+
+  timeFilter.addEventListener('change', applyFilters);
+  statusFilter.addEventListener('change', applyFilters);
 </script>

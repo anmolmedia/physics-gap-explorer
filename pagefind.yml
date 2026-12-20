@@ -1,0 +1,8 @@
+site: dist
+exclude_selectors:
+  - ".site-header"
+  - "footer"
+  - ".filters"
+  - "#gap-grid"
+  - ".paper-list"
+  - ".gap-form"
