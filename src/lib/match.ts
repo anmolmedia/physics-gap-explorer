@@ -35,6 +35,8 @@ const CATEGORY_HINTS: Record<string, string[]> = {
   'cond-mat.stat-mech': ['localization', 'monte carlo', 'ising', 'thermal', 'entropy'],
   'cond-mat.mtrl-sci': ['kitaev', 'skyrmion', 'crystal', 'phonon', 'band'],
   'cond-mat.soft': ['glass', 'polymer', 'colloid', 'active matter'],
+  'nucl-th': ['shell model', 'nuclear matrix', 'double beta', 'neutrinoless', 'ab initio', 'chiral', 'equation of state', 'r-process', 'fission', 'halo', 'drip line', 'magic number', 'cevns'],
+  'nucl-ex': ['spectroscopy', 'gamma', 'fission', 'halo', 'neutron', 'proton', 'beta decay', 'cevns', 'isomer', 'drip line'],
 };
 
 function normalize(s: string): string {
@@ -89,7 +91,6 @@ export function papersForGap(gap: GapLike, papers: PaperLike[], limit = 5): Pape
   return hits.slice(0, limit);
 }
 
-// One-pass tool linking: matches all tool names in a single regex pass.
 export function linkTools(text: string, base: string): string {
   if (!text) return text;
   const sorted = [...tools].sort((a, b) => b.name.length - a.name.length);

@@ -55,6 +55,7 @@ const recentMatches = papersForGap(
   <h1>{gap.data.title}</h1>
 
   <div class="meta" style="margin-bottom:1.5rem;">
+    <span class="badge field">{gap.data.field}</span>
     <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
     <span class="badge {gap.data.status}">{gap.data.status}</span>
     {gap.data.verified ? (
@@ -92,7 +93,13 @@ const recentMatches = papersForGap(
             <a href={`https://arxiv.org/abs/${p.arxiv}`} target="_blank" rel="noopener">
               {p.title}
             </a>
-          ) : (<span>{p.title}</span>)}
+          ) : p.doi ? (
+            <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">
+              {p.title}
+            </a>
+          ) : (
+            <span>{p.title}</span>
+          )}
         </li>
       ))}
     </ul>

@@ -276,3 +276,9 @@ footer a { color: var(--accent); }
   border-color: #f0c674;
   color: #8a6a00;
 }
+
+.badge.field {
+  background: #f0f0ff;
+  border-color: #c0c0f0;
+  color: #3a3a8a;
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch recent condensed-matter papers from arXiv and append to src/data/papers.json."""
+"""Fetch recent condensed-matter and nuclear-physics papers from arXiv."""
 
 import urllib.request
 import urllib.parse
@@ -10,23 +10,26 @@ import sys
 import time
 
 CATEGORIES = [
-    "cond-mat.str-el",     # strongly correlated electrons
-    "cond-mat.mes-hall",   # mesoscale and nanoscale physics
-    "cond-mat.supr-con",   # superconductivity
-    "cond-mat.stat-mech",  # statistical mechanics
-    "cond-mat.mtrl-sci",   # materials science
-    "cond-mat.soft",       # soft condensed matter
+    # Condensed matter
+    "cond-mat.str-el",
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con",
+    "cond-mat.stat-mech",
+    "cond-mat.mtrl-sci",
+    "cond-mat.soft",
+    # Nuclear physics
+    "nucl-th",
+    "nucl-ex",
 ]
 
 DATA_FILE = "src/data/papers.json"
-MAX_PAPERS = 500
+MAX_PAPERS = 800
 MAX_PER_CATEGORY = 25
 
 NS = {"a": "http://www.w3.org/2005/Atom"}
 
 
 def strip_version(arxiv_id: str) -> str:
-    """Normalise both old-style (cond-mat/0408370) and new-style (2405.12345) IDs."""
     if "/" in arxiv_id:
         base, num = arxiv_id.rsplit("/", 1)
         return f"{base}/{num.split('v')[0]}"
@@ -92,7 +95,7 @@ def main() -> int:
         except Exception as e:
             print(f"    error: {e}", file=sys.stderr)
             continue
-        time.sleep(3)  # arXiv asks for >= 3s between requests
+        time.sleep(3)
         try:
             batch = parse_feed(xml_data)
         except ET.ParseError as e:

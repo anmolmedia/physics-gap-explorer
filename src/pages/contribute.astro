@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 const rawBase = import.meta.env.BASE_URL;
 const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
-const REPO = 'anmolmedia/physics-gap-explorer';
 ---
 
 <Base title="Contribute a gap">
@@ -27,6 +26,12 @@ const REPO = 'anmolmedia/physics-gap-explorer';
     </label>
 
     <div class="form-row">
+      <label>Field
+        <select id="f-field">
+          <option value="condensed-matter" selected>condensed-matter</option>
+          <option value="nuclear-physics">nuclear-physics</option>
+        </select>
+      </label>
       <label>Time budget
         <select id="f-time">
           <option value="weekend">weekend</option>
@@ -54,7 +59,7 @@ const REPO = 'anmolmedia/physics-gap-explorer';
       <legend>Evidence paper (at least one)</legend>
       <div id="papers-container">
         <div class="paper-row">
-          <input class="p-arxiv" type="text" placeholder="arXiv ID e.g. cond-mat/0010440" />
+          <input class="p-arxiv" type="text" placeholder="arXiv ID or leave blank" />
           <input class="p-title" type="text" placeholder="Paper title" />
         </div>
       </div>
@@ -114,6 +119,7 @@ const REPO = 'anmolmedia/physics-gap-explorer';
 
   function buildMarkdown(): string {
     const title = ($('f-title') as HTMLInputElement).value.trim();
+    const field = ($('f-field') as HTMLSelectElement).value;
     const time = ($('f-time') as HTMLSelectElement).value;
     const difficulty = ($('f-difficulty') as HTMLInputElement).value || '3';
     const status = ($('f-status') as HTMLSelectElement).value;
@@ -129,7 +135,7 @@ const REPO = 'anmolmedia/physics-gap-explorer';
     const front = [
       '---',
       `title: ${q(title)}`,
-      'field: condensed-matter',
+      `field: ${field}`,
       `time_budget: ${time}`,
       `difficulty: ${difficulty}`,
       `status: ${status}`,

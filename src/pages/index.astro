@@ -24,9 +24,9 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
 <Base title="Physics Gap Explorer">
   <h1>Physics Gap Explorer</h1>
   <p>
-    Curated research gaps in condensed matter physics, with an honest
+    Curated research gaps in condensed matter and nuclear physics, with an honest
     time estimate for each. {gaps.length} gaps ({verifiedCount} curator-verified).
-    Filter by time budget, status, or subfield tag.
+    Filter by field, time budget, status, or subfield tag.
   </p>
 
   <div class="filters">
@@ -35,6 +35,11 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
       type="search"
       placeholder="Search titles, tags, and full gap text..."
     />
+    <select id="field-filter">
+      <option value="">Any field</option>
+      <option value="condensed-matter">Condensed matter</option>
+      <option value="nuclear-physics">Nuclear physics</option>
+    </select>
     <select id="time-filter">
       <option value="">Any time budget</option>
       <option value="weekend">I have a weekend</option>
@@ -70,6 +75,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
         class="gap-card"
         href={`${base}gaps/${gap.id}/`}
         data-id={gap.id}
+        data-field={gap.data.field}
         data-time={gap.data.time_budget}
         data-status={gap.data.status}
         data-verified={String(gap.data.verified)}
@@ -78,6 +84,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
       >
         <h2>{gap.data.title}</h2>
         <div class="meta">
+          <span class="badge field">{gap.data.field}</span>
           <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
           <span class="badge {gap.data.status}">{gap.data.status}</span>
           {gap.data.verified ? (
@@ -106,6 +113,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
 
 <script>
   const search = document.getElementById('search') as HTMLInputElement;
+  const fieldFilter = document.getElementById('field-filter') as HTMLSelectElement;
   const timeFilter = document.getElementById('time-filter') as HTMLSelectElement;
   const statusFilter = document.getElementById('status-filter') as HTMLSelectElement;
   const verifiedFilter = document.getElementById('verified-filter') as HTMLSelectElement;
@@ -121,6 +129,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
 
   function applyFilters() {
     const q = search.value.trim().toLowerCase();
+    const f = fieldFilter.value;
     const t = timeFilter.value;
     const s = statusFilter.value;
     const v = verifiedFilter.value;
@@ -133,6 +142,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
       } else {
         okText = !q || (card.dataset.text || '').includes(q);
       }
+      const okField = !f || card.dataset.field === f;
       const okTime = !t || card.dataset.time === t;
       const okStatus = !s || card.dataset.status === s;
       const tags = (card.dataset.tags || '').split(',').filter(Boolean);
@@ -140,7 +150,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
       const isVerified = card.dataset.verified === 'true';
       const okVerified = !v || (v === 'verified' ? isVerified : !isVerified);
 
-      const visible = okText && okTime && okStatus && okTag && okVerified;
+      const visible = okText && okField && okTime && okStatus && okTag && okVerified;
       card.style.display = visible ? '' : 'none';
       if (visible) shown++;
     }
@@ -204,6 +214,7 @@ const verifiedCount = gaps.filter((g) => g.data.verified).length;
     window.clearTimeout(debounceId);
     debounceId = window.setTimeout(() => runSearch(search.value.trim()), 150);
   });
+  fieldFilter.addEventListener('change', applyFilters);
   timeFilter.addEventListener('change', applyFilters);
   statusFilter.addEventListener('change', applyFilters);
   verifiedFilter.addEventListener('change', applyFilters);

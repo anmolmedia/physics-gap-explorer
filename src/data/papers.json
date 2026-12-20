@@ -272,6 +272,20 @@
     "url": "https://arxiv.org/abs/2612.29315"
   },
   {
+    "arxiv_id": "2612.29279",
+    "title": "From chiral quark effective theory to color superconductivity: Matching onto the quark-meson-diquark model",
+    "abstract": "The Nambu-Jona-Lasinio (NJL) model is widely used as a low-energy effective model of QCD at finite temperature and density. The model is non-renormalizable in the sense that loop corrections generate ultraviolet divergences that cannot be removed by a redefinition of the parameters of the Lagrangian. The divergences are typically regulated by a hard cutoff, which gives rise to cutoff artefacts, for example at finite baryon density in color-superconducting phases of QCD. It is advantageous to consider the NJL Lagrangian as the first term in a systematic expansion of a low-energy chiral quark effective theory (NJL-EFT). This purely fermionic theory is valid between the hadronization scale $Λ_{ had}$ and the UV cutoff scale $Λ_{ UV}$, above which dynamical gluons and quarks propagate as active degrees of freedom. At the scale Lambda_had quark-antiquark and quark-quark correlations become resonant and must be bosonized into emergent mesonic and diquark degrees of freedom. Below this scale, the system can be described by the renormalizable quark-meson-diquark model. By matching the two theories at the hadronization scale, we can express the current quark mass, the four-quark and eight-quark couplings in terms of the pion and sigma mass, the pion decay constant, and the constituent quark mass. There is a one-to-one mapping between the diquark mass and diquark couplings in the QMD model and the four-diquark and eight-diquark couplings in NJL-EFT- Hadronization solves the cutoff artefact of the NJL model by generating kinetic terms for the diquarks in the QMD model that contains the relevant chemical potential. The UV divergence is subsequently removed by renormalization of the diquark field in the QMD thermodynamic potential.",
+    "authors": [
+      "Jens O. Andersen"
+    ],
+    "published": "2026-12-17T18:02:20Z",
+    "categories": [
+      "hep-ph",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.29279"
+  },
+  {
     "arxiv_id": "2612.29250",
     "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
     "abstract": "Artificial Kitaev chains, built from quantum-dots coupled through superconductor-semiconductor hybrid segments, offer a bottom-up route to Majorana zero modes. Recent experiments have demonstrated sweet-spots, single-shot parity readout and coherent parity oscillations between two chains, realizing the first Majorana parity qubit. As qubit operations are not topologically protected, the coupler between the chains is critical for coherence. We develop a microscopic framework for hybrid quantum-dot arrays including $1/f$ charge noise, linking qubit dynamics and dephasing directly to experimental gate voltages. We uncover the distinct dephasing regimes and their underlying microscopic mechanisms, and show that replacing a normal quantum-dot coupler with a proximitized hybrid segment introduces noise sweet-spots and suppresses near-resonance dephasing. Together with holistic, noise-aware optimization of the Majorana sweet spots, this architecture enables fast ($\\sim 100$ MHz) coherent operations with quality factors above $10^2$ in extended chains.",
@@ -1051,6 +1065,22 @@
     "url": "https://arxiv.org/abs/2612.28659"
   },
   {
+    "arxiv_id": "2612.28651",
+    "title": "Mode entanglement and correlations in proton--neutron systems with isovector pairing interaction",
+    "abstract": "For ground states of nuclear systems with isovector pairing interaction, mode entanglement and correlations are studied using the quantities one-mode entropy, one-body entanglement entropy, mutual information, two-mode occupation number correlation and four-mode occupation number correlation. In the analytically solvable case of dynamically broken SO(5) symmetry, for a multiplicity-free single particle model space, it is shown that for self-conjugate nuclei one-body entanglement entropy and total correlation coincide and take the maximal value, due to the equality of one-mode entropies. Beyond these cases, full configuration interaction calculations are presented for the sd shell taking into account nondegenerate single particle energies. In the mutual informations for self-conjugate nuclei, a characteristic correlation pattern and an odd-even staggering effect are observed. For seniority-zero states, some aspects of four-mode correlations are studied through two-mode correlations.",
+    "authors": [
+      "P. Salamon",
+      "A. T. Kruppa",
+      "Ö. Legeza",
+      "J. Kovács"
+    ],
+    "published": "2026-12-17T13:26:17Z",
+    "categories": [
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.28651"
+  },
+  {
     "arxiv_id": "2612.28595",
     "title": "Active particles in a flat channel with soft obstacles manifest a finite current and anomalous diffusion",
     "abstract": "The transport of self-propelled microorganisms and synthetic microswimmers through porous media plays a vital role in environmental, biological, and engineering processes. In this work, we investigate the diffusive nature of non-interacting active Brownian particles (ABPs) in a two-dimensional (2D) flat channel containing randomly distributed soft obstacles. Interestingly, the mean particle velocity exhibits a robust non-monotonic dependence on obstacle stiffness $k$, with a maximum at an intermediate value of $k$ across different realizations of the disordered obstacle landscape. Furthermore, we show that $k$ governs the transition from diffusive motion to trapping through a competition between obstacle-induced confinement and noise-assisted escape, leading to anomalous diffusion at intermediate $k$. Here, the onset of localization is governed primarily by the translational diffusion $D_t$, which controls noise-assisted escape from obstacle-induced traps, whereas rotational diffusion $D_r$ mainly modifies the orientational persistence and the intermediate anomalous-diffusion regime. Our results help elucidate fundamental diffusive transport in disordered environments such as porous media and biological systems.",
@@ -1114,6 +1144,20 @@
       "nucl-th"
     ],
     "url": "https://arxiv.org/abs/2612.28553"
+  },
+  {
+    "arxiv_id": "2612.28546",
+    "title": "Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma",
+    "abstract": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\\infty(η)/τ$, $e_x=-c_\\infty'(η)/(στ^2)$, with $c_\\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\\gg1/σ\\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part is this attractor, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\\proptoτ^{-a}$ ($a<1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\\le2.3\\times10^{-5}$ and $λ-1=(3.8$-$5.3)\\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that the large acceleration of the separable solution is carried by its initial longitudinal flow. At RHIC freeze-out the midrapidity $\\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.",
+    "authors": [
+      "M. Haddadi Moghaddam"
+    ],
+    "published": "2026-12-17T12:35:08Z",
+    "categories": [
+      "nucl-th",
+      "hep-ph"
+    ],
+    "url": "https://arxiv.org/abs/2612.28546"
   },
   {
     "arxiv_id": "2612.28540",
@@ -1270,6 +1314,20 @@
     "url": "https://arxiv.org/abs/2612.28397"
   },
   {
+    "arxiv_id": "2612.28339",
+    "title": "Measurement of charged and neutral kaons in Ar+Sc collisions at the NA61/SHINE experiment",
+    "abstract": "Measurements of charged and neutral kaon production provide a direct test of the approximate isospin symmetry of strong interactions. The NA61/SHINE Collaboration previously reported an excess of charged over neutral kaons in the 10\\% most central Ar+Sc collisions at 75$A$~GeV/$c$~\\cite{isospin_nc}. This contribution presents new preliminary results on \\Ks production in the 10\\% most central Ar+Sc collisions at 150$A$~GeV/$c$ (center-of-mass energy per nucleon pair $\\sNN=16.8$~GeV). The neutral-kaon measurement is compared with published charged-kaon data from the same collision system and centrality class. At mid-rapidity, the preliminary charged-to-neutral kaon ratio is $R_K=(K^+ + K^-)/(2K^{0}_{\\mathrm{S}})=1.209\\pm0.065$, where the quoted uncertainty is total. The new result extends the \\NAS observation of the charged-over-neutral kaon excess to the highest Super Proton Synchrotron (SPS) energy available for the Ar+Sc system.",
+    "authors": [
+      "Angelika Tefelska for the NA61/SHINE Collaboration"
+    ],
+    "published": "2026-12-17T10:23:17Z",
+    "categories": [
+      "nucl-ex",
+      "hep-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.28339"
+  },
+  {
     "arxiv_id": "2612.28328",
     "title": "Universal indirect few-exciton bound states",
     "abstract": "Indirect biexcitons in two-dimensional electron-hole bilayers are known to unbind above a critical interlayer separation d_c. We point out that just below d_c the biexciton is a universal exponentially shallow two-dimensional halo state. This implies the existence of polyexciton states with universal properties. Solving the generalized Skorniakov-Ter-Martirosian equation for excitons carrying electron and hole spin indices, with resonant singlet-singlet pair interactions, we show that the leading-order theory has exactly one triexciton bound state. Its binding energy is B_3=1.2256847162(1) B_2, where B_N denotes the total binding relative to N free excitons. In this scenario, this leading-order state exists near threshold for any fixed positive electron-hole mass ratio, and its dissociation threshold coincides with d_c. A renormalization-group-improved mean-field argument predicts self-bound polyexcitons for 1 << N << N_crit, with B_{N+1}/B_N -> 1.711 and characteristic radii satisfying R_{N+1}/R_N -> 0.765. The upper particle-number scale N_crit grows inversely with d_c-d. We compare the universal scaling with explicit correlated-Gaussian results for N=3-8. The energy sequence approaches the scaling limit and shows a pronounced even-odd pattern; its numerical and contact-limit uncertainties are assessed separately.",
@@ -1411,6 +1469,42 @@
     "url": "https://arxiv.org/abs/2612.28045"
   },
   {
+    "arxiv_id": "2612.28001",
+    "title": "A New System for Measurement of Absolute Photon Flux at the High Intensity $γ$-Ray Source",
+    "abstract": "A new system has been developed for measuring the absolute $γ$-ray flux at the High Intensity Gamma-ray Source facility with an uncertainty of $\\le3\\%$ for photons in the energy range 4-100 MeV. The general method involves using remotely variable high-precision copper attenuators placed both upstream and downstream of a transmissive scintillating paddle detector, combined with a nearly $100\\%$ efficient NaI detector located at the end of the beam line. Several new components were commissioned: detectors which measure photon scattering from the cavity mirrors, the downstream copper attenuator set, a rebuilt 4-paddle coincidence-based measurement system, and a dedicated data acquisition system. An important new capability is absolute calibration of flux measurement devices over their full dynamic ranges, allowing count rate linearity to be characterized up to the maximum flux the accelerator can produce. We also report $^{nat}$Cu$(γ,tot)$ cross-sections, including atomic and nuclear components, which may be useful for constraining photon attenuation calculations. The commissioning process included measurements of the $^{197}$Au($γ,n)^{196}$Au cross section by photon activation technique. The measured cross sections are in excellent agreement with the literature values.",
+    "authors": [
+      "F. Q. L. Friesen",
+      "S. W. Finch",
+      "M. W. Ahmed",
+      "A. Banu",
+      "L. Cressman",
+      "A. Ebner",
+      "D. Godagama",
+      "C. R. Howell",
+      "S. Jia",
+      "S. Estupinan Jimenez",
+      "H. J. Karwowski",
+      "R. C. Malone",
+      "E. Mancil",
+      "R. Mendez",
+      "S. Mikhailov",
+      "R. E. Pywell",
+      "A. P. D. Ramirez",
+      "J. A. Silano",
+      "W. Tornow",
+      "A. P. Tonchev",
+      "N. Walton",
+      "Y. K. Wu",
+      "J. Zhou"
+    ],
+    "published": "2026-12-17T06:19:35Z",
+    "categories": [
+      "physics.ins-det",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.28001"
+  },
+  {
     "arxiv_id": "2612.27989",
     "title": "A glimpse into solid physics via holographic duality",
     "abstract": "This paper provides a brief overview of recent progress in applying a simple gravitational tool known as the holographic axion model to investigate long-distance dynamics of strongly coupled solid systems. We focus on how finite shear deformations reshape the global structure of the dual black hole and how the holographic model describes viscoelastic responses beyond the linear regime, and reveal the interrelations among nonlinear elasticity, thermodynamics, mechanical failure and quantum complexity. The contents of the paper are mainly based on invited talks presented at the 2025 Fall Meeting of Chinese Physical Society (CPS) and the 16th Asia Pacific Physics Conference (APPC16).",
@@ -1516,6 +1610,26 @@
     "url": "https://arxiv.org/abs/2612.27873"
   },
   {
+    "arxiv_id": "2612.27868",
+    "title": "Helicity amplitudes of $N(1680)$ and $N(1720)$ resonances in $pγ^*\\to N^*$ process",
+    "abstract": "We investigate the $pγ^* \\to N(1680)$ and $N(1720)$ electromagnetic transitions. The helicity amplitudes ($A_{1/2}$, $A_{3/2}$, $S_{1/2}$) are evaluated by explicitly incorporating both the constituent quark-core and meson-cloud contributions, where the chiral quark model is applied for the meson-quark interaction and the meson-loop diagram is regularized via the Pauli-Villars method. It is found that the meson-cloud contribution accounts for about half the total amplitudes at small $Q^2$ values. Fitting the model results to experimental electroproduction data reveals different spatial structures for the two resonances. For the $N(1680)$, the symmetric $L=2$ configuration appears dominant, whereas the $N(1720)$ exhibits a nearly equal mixture of symmetric and mixed-symmetric $L=2$ components. The mixed-symmetry component is essential for reproducing the $N(1720)$ low-$Q^2$ data. Our results underscore the critical roles of meson clouds and spatial configurations in understanding baryon structures.",
+    "authors": [
+      "Attaphon Kaewsnod",
+      "Kai Xu",
+      "Zheng Zhao",
+      "Warintorn Sreethawong",
+      "Ayut Limphirat",
+      "Khanchai Khosonthongkee",
+      "Yupeng Yan"
+    ],
+    "published": "2026-12-17T04:07:20Z",
+    "categories": [
+      "hep-ph",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.27868"
+  },
+  {
     "arxiv_id": "2612.27740",
     "title": "Light-induced manipulation of oxygen hybridization in cuprates",
     "abstract": "Optical dressing is well established as a means of controlling electronic bands in weakly correlated materials, but how it modifies local orbital energies in strongly correlated systems remains unresolved. In cuprates, the interplay between copper and oxygen states governs the low-energy electronic and magnetic properties and can be probed through charge-transfer transitions between these orbitals. Here we use time-resolved resonant inelastic x-ray scattering at the oxygen $K$-edge to track these transitions in La$_{2-x}$Sr$_x$CuO$_4$ across superconducting and overdoped metallic regimes. Femtosecond photoexcitation promptly increases the charge-transfer energy scale, opposite to its decrease under equilibrium hole doping. This transient increase grows with hole doping, while the low-energy plasmon softens and broadens. Many-body simulations of a three-band Hubbard model reproduce the charge-transfer hardening, and Floquet theory supports optical dressing as the leading mechanism in the simulated response. Our results identify the manipulation of metal-ligand energies as a key route for extending optical Hamiltonian engineering to strongly correlated electronic states.",
@@ -1556,6 +1670,22 @@
       "cond-mat.supr-con"
     ],
     "url": "https://arxiv.org/abs/2612.27740"
+  },
+  {
+    "arxiv_id": "2612.27696",
+    "title": "Confirmation of the spherical-like $γ$-soft spectra in the normal states of $^{110,112,114}$Cd",
+    "abstract": "The newly proposed spherical-like $γ$-soft spectra are further tested for the selected higher-lying normal states in $^{110,112,114}$Cd up to the $12_1^+$ state. The comparison emphasizes the relative positions of the levels and the overall arrangements of the bands. The calculations reproduce the level features and the main relative E2 transition strengths, and also reproduce the main descending, staircase-like outlines formed by the related experimental levels. The most consistent comparison is provided by $^{112}$Cd. The adjacent $^{110}$Cd and $^{114}$Cd retain the same main organization. The nearly perfect fitting effect confirms the spherical-like $γ$-soft interpretation of the Cd nuclei.",
+    "authors": [
+      "Guo-quan Jiang",
+      "Suo-chang Jin",
+      "Tie Wang",
+      "Tao Wang"
+    ],
+    "published": "2026-12-17T00:43:38Z",
+    "categories": [
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.27696"
   },
   {
     "arxiv_id": "2612.27683",
@@ -1657,6 +1787,24 @@
     "url": "https://arxiv.org/abs/2612.27433"
   },
   {
+    "arxiv_id": "2612.27411",
+    "title": "Simulation of $^6$Be, $^8$He and $^{18}$O in Noisy Digital Quantum Hardware",
+    "abstract": "Simulating nuclear structure on current quantum hardware requires shallow circuits and careful treatment of noise. We perform nuclear shell model simulations for nuclei with only protons or neutrons in the valence space using a pair encoding, which halves the number of qubits needed and greatly simplifies the representation of two-nucleon interactions. We use the ADAPT variational quantum eigensolver algorithm and run our simulations at the IonQ Forte trapped-ion and the Qmio superconducting processors. For the latter, we implement readout-error and basis averaging error mitigation techniques. We prepare the ground state with the greedy gradient-free approach, and measure the energy with a single computational-basis measurement plus a sign measurement in a rotated basis. In both platforms, our results for the ground-state energy of 6Be show a relative error of less than 0.5% with respect to the exact result. For 8He and 18O we reach relative errors of 5.6% and 3.3%, respectively. Overall, we find that hardware noise, rather than shot noise, limits the accuracy. The main errors we experience modify the orbitals occupied by the nucleon pairs, do not conserve nucleon number, and flip the sign of some energy contributions.",
+    "authors": [
+      "Arnau Morón",
+      "Emanuele Costa",
+      "Joan Ainaud-Fondevila",
+      "Kerman Gallego-Lizarribar",
+      "Javier Menéndez",
+      "Arnau Rios"
+    ],
+    "published": "2026-12-16T19:07:53Z",
+    "categories": [
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.27411"
+  },
+  {
     "arxiv_id": "2612.27392",
     "title": "Strong Andreev spin-photon coupling in planar germanium",
     "abstract": "In the presence of spin-orbit interaction (SOI), an Andreev bound state with odd occupancy can carry a spin-dependent supercurrent, enabling fast readout and long-range coupling of Andreev spins. A promising platform for Andreev spin physics is germanium (Ge) as it combines weak hyperfine interaction, which favours long spin coherence times, with proximity-induced superconductivity. However, the spin-dependent supercurrent on which both readout and coupling rely has so far not been observed in planar Ge, and theoretical studies suggest that strain strongly suppresses it. To overcome this challenge, we define a proximitized quantum dot in an ultra-shallow Ge quantum well and embed it in a high-impedance granular aluminum resonator. Microwave spectroscopy resolves spin-split Andreev levels whose flux and magnetic-field dependence reveal an effective SOI comparable to that of state-of-the-art III-V devices. Tuning the spin transition into resonance with the resonator, we demonstrate strong, tunable coupling between a hole Andreev spin in a single quantum dot and a microwave photon, with $g/2π$ = 38 MHz exceeding both the resonator and spin linewidths. These results lay the groundwork for the realization of Andreev spin qubits in Ge and their long-distance coupling.",
@@ -1716,6 +1864,29 @@
     "url": "https://arxiv.org/abs/2612.27230"
   },
   {
+    "arxiv_id": "2612.27161",
+    "title": "Complete four-loop pressure of cold and dense quark matter",
+    "abstract": "Extending the weak-coupling expansion of the pressure of cold and dense quark matter to Next-to-Next-to-Next-to-Leading order (N3LO) has remained an open problem since the classic N2LO result of Freedman and McLerran in 1977. Here we present the complete N3LO pressure, including the previously unknown contribution from four-loop vacuum diagrams containing massless quark loops. We assess the perturbative uncertainty through renormalization-scale variation and by estimating the effect of missing higher-order contributions and compare the result to lower-order predictions.",
+    "authors": [
+      "Tyler Gorda",
+      "Aapeli Kärkkäinen",
+      "Aleksi Kurkela",
+      "Pablo Navarrete",
+      "Mika Nurmela",
+      "Risto Paatelainen",
+      "Kaapo Seppänen",
+      "Saga Säppi",
+      "Aleksi Vuorinen"
+    ],
+    "published": "2026-12-16T18:40:43Z",
+    "categories": [
+      "hep-ph",
+      "astro-ph.HE",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.27161"
+  },
+  {
     "arxiv_id": "2612.27090",
     "title": "Bulk superconducting gap and pair-breaking excitation in bilayer nickelates",
     "abstract": "The energy scale and structure of the superconducting gap hold the key to the pairing mechanism of unconventional superconductors. In the bilayer nickelates, superconductivity under pressure sets in at resistive onsets approaching $100\\,\\mathrm{K}$, but zero resistance and then diamagnetism often appear tens of kelvin lower. It has remained unclear at which of these temperatures Cooper pairs form in the bulk, and how large the bulk gap is. Here we measure this gap in pressurized La$_2$SmNi$_2$O$_7$ single crystals with polarized electronic Raman scattering, a bulk-sensitive probe. The pair-breaking peak at $2Δ\\approx23$-$25\\,\\mathrm{meV}$ emerges only near the diamagnetic transition, about $30\\,\\mathrm{K}$ below the resistive onset. The bulk thus becomes superconducting only at this transition, whereas the resistive signatures arise from a small superconducting volume fraction. Referenced to this transition, the ratio of gap to transition temperature is smaller than in representative hole-doped cuprate and iron-based superconductors. Compared with multiorbital calculations, the polarization dependence of the peak places the dominant gap on a single Fermi-surface sheet of mixed orbital character, which requires opposite signs of pairing within and between the layers. The shape of the peak indicates a moderately anisotropic gap, consistent with an $s_{\\pm}$ state. Our results provide the structure and pairing strength of the bulk gap as a benchmark for microscopic theories and indicate which spectroscopic markers are meaningful in heterogeneous superconductors.",
@@ -1757,6 +1928,21 @@
     "url": "https://arxiv.org/abs/2612.27079"
   },
   {
+    "arxiv_id": "2612.27050",
+    "title": "Neutron-hidden neutron mixing in a string model: an instanton estimate for a compactification scale above the GUT scale",
+    "abstract": "Searches for neutron conversion into a hidden sector already constrain matter mixing in braneworld models. Previously estimated outside string theory, the elementary interbrane coupling $g$ is estimated here within the framework of the Type IIB model proposed in [M. Sarrazin, Eur. Phys. J. C $\\textbf{86}$, 1456 (2026)], where mixing can arise from a D-brane instanton and is exponentially suppressed as the wrapped internal four-volume increases. For an illustrative geometry with a compactification scale above the grand unification scale, we find that, under our reference assumptions on the neutron coupling and gauge background, the estimated neutron-hidden neutron mixing lies within a factor of a few of the sensitivity reached by the STEREO neutron regeneration search. We identify the region of parameter space where such searches could probe the mixing.",
+    "authors": [
+      "Michaël Sarrazin"
+    ],
+    "published": "2026-12-16T17:48:35Z",
+    "categories": [
+      "hep-ph",
+      "hep-th",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.27050"
+  },
+  {
     "arxiv_id": "2612.26828",
     "title": "Robust accidental near-degeneracy as a route to time-reversal-symmetry-breaking superconductivity",
     "abstract": "Intrinsic time-reversal-symmetry-breaking (TRSB) superconductivity can arise from a complex combination of two pairing components, $Δ_1+iΔ_2$. Crystal symmetry can enforce their degeneracy when both components belong to the same multidimensional irreducible representation. For components in different irreducible representations, accidental degeneracy generally requires fine-tuning of interaction strengths. Here we show that robust accidental near-degeneracy can arise without fine-tuning due to an approximate symmetry. In a two-orbital model on a square lattice, the absence of interorbital hybridization and pair hopping leads to an exact $[U(1)\\times U(1)]\\rtimes C_4$ symmetry that enforces degeneracy between the extended-$s'$ and $d_{x^2-y^2}$ intraband pairing states, irrespective of interaction strength. Restoring hybridization and pair hopping lifts this degeneracy only weakly, yielding robust near-degeneracy over a broad parameter range. Furthermore, first-principles calculations for Sr$_2$RuO$_4$ reveal that this mechanism produces near-degeneracy between two pairing instabilities--extended-$s'$ and $d_{x^2-y^2}$. Biaxial tensile strain substantially expands the interaction range in which the near-degenerate extended-$s'$ and $d_{x^2-y^2}$ states are the leading instabilities. Ginzburg-Landau analysis shows that this near-degeneracy creates favorable conditions for the formation of an $s'+ id$ TRSB state. Our results establish a microscopic mechanism for robust near-degeneracy between distinct pairing representations, suggesting a route to TRSB in Sr$_2$RuO$_4$ and other unconventional superconductors.",
@@ -1796,6 +1982,37 @@
     "url": "https://arxiv.org/abs/2612.26823"
   },
   {
+    "arxiv_id": "2612.27308",
+    "title": "Kaon Femtoscopy at High Baryon Density",
+    "abstract": "Kaons, unlike pions, are less affected by contributions from resonance decays and have smaller hadronic cross-sections, providing a cleaner probe of the particle-emitting source. We present the first energy-dependent measurements of identical-kaon femtoscopic correlations in Au+Au collisions at $\\sqrt{s_{\\rm NN}}$ = 3.0, 3.2, 3.5, 3.9, and 4.5 GeV, obtained by the STAR experiment at RHIC. We perform a systematic analysis of one-dimensional kaon correlation functions (CF) and compare with those of pions. The extracted radius parameter ($R_{\\rm inv}$) and correlation strength ($λ$) are consistent between charged and neutral kaons within uncertainties, with only weak energy dependence. And, the $R_{\\rm inv}$ values for both kaon species are smaller than those of pions, while their $λ$ values are larger. As a function of pair transverse mass, Kaon source sizes show a deviation from those of pions, which may indicate incomplete thermalization between strange and light hadrons in these collisions. However, the deviation becomes smaller when the pion fit excludes the lowest-$m_{\\rm T}$ point. Additionally, the $K^{0}\\mbox{-}\\bar{K}^{0}$ abundance asymmetry ($ε$) tends to decrease with increasing collision energy, suggesting an important role for associated production at high baryon density.",
+    "authors": [
+      " STAR Collaboration"
+    ],
+    "published": "2026-12-16T15:02:28Z",
+    "categories": [
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.27308"
+  },
+  {
+    "arxiv_id": "2612.26726",
+    "title": "Quarkonium production in pp collisions at top LHC energies within a Coalescence plus Fragmentation approach",
+    "abstract": "We investigate charmonium and bottomonium production in proton-proton collisions at top LHC energies with a hybrid coalescence-plus-fragmentation approach. The approach discussed in this work is the one that has shown success in describing the open heavy-flavor hadrochemistry in nucleus-nucleus and proton-proton collisions. Quarkonium formation at low and intermediate transverse momentum is computed via coalescence with the Wigner formalism, where the Wigner distributions are constructed from bound-state wave functions obtained by solving the Schrödinger equation with a Cornell potential. To isolate the role of medium effects in small systems and spatial and momentum correlations between heavy quarks and antiquarks, we compare three limiting scenarios for the heavy-quark phase-space distribution prior to hadronization: (i) direct hadronization from vacuum-like initial spectra without angular correlations for the momenta, and (ii) propagation of both charm and bottom quarks in a short-lived, high-multiplicity pp fireball followed by hadronization, where heavy quarks evolve according to a relativistic Boltzmann transport equation including elastic interactions (iii) adding also the spatial and momentum correlation for heavy quark and heavy antiquark pairs. We show that, if a deconfined QGP-like medium is assumed to form in $pp$ at LHC energies and a subsequent in-medium evolution is implemented, then the resulting coalescence component is enhanced at low $p_T$. While the inclusion of both medium evolution and pair correlations improves the description of the measured $J/ψ$, $ψ(2S)$, $Υ(1S)$, $Υ(2S)$ and $Υ(3S)$ spectra within a common framework, with similar qualitative trends at both collision energies.",
+    "authors": [
+      "Gloria Calà",
+      "Vincenzo Minissale",
+      "Maria Lucia Sambataro",
+      "Vincenzo Greco",
+      "Salvatore Plumari"
+    ],
+    "published": "2026-12-16T15:00:03Z",
+    "categories": [
+      "hep-ph",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26726"
+  },
+  {
     "arxiv_id": "2612.26636",
     "title": "Global driving of superconducting qubits through a shared control line",
     "abstract": "Scaling superconducting quantum processors to the million-qubit regime required for fault tolerance is obstructed by a \"wiring bottleneck\": each qubit is conventionally controlled through a dedicated coaxial line, making the cryogenic and electronic overhead grow linearly with system size. Several proposed architectures circumvent this scaling by routing microwave control through a shared global drive line that couples to many qubits at once. Here, we report the electromagnetic simulation and experimental characterization of an on-chip global drive line, split into two equal branches and coupled to two superconducting transmon qubits, which we excite simultaneously with a single shared signal. Using randomized benchmarking and interleaved benchmarking of a Hadamard gate, we compare gate performance on the shared line against a conventional local drive line on the same chip and find that the global line performs as well as or better than the local lines. We also use the shared line to demonstrate parallel execution of single-qubit gates on two qubits using a single drive tone. These results validate the drive-line component on which several proposed global quantum computing architectures rely, and show that sharing the line does not compromise signal integrity or gate fidelity.",
@@ -1832,6 +2049,26 @@
     "url": "https://arxiv.org/abs/2612.26635"
   },
   {
+    "arxiv_id": "2612.26497",
+    "title": "Associated production of a vector boson and an identified hadron at NNLO in QCD",
+    "abstract": "We present the first application of phase-space slicing to the production of a $Z$ or $W$ boson in association with an identified hadron in proton--proton collisions at next-to-next-to-leading order (NNLO) in QCD. While the transverse momenta of the boson and the hadron need not balance even at Born level, collinear fragmentation preserves their back-to-back configuration in azimuth. We exploit this observation to perform $q_T$ subtraction using a single component of the recoil, without reconstructing a jet. For $Z$-tagged charged hadrons at the LHC, the NNLO corrections harden the transverse-momentum spectrum and reduce the scale dependence by more than a factor of three at large transverse momentum. These results provide the perturbative input for a simultaneous determination of parton distribution and fragmentation functions at NNLO using LHC data.",
+    "authors": [
+      "Shen Fang",
+      "Jun Gao",
+      "Ding Yu Shao",
+      "Bin Zhou"
+    ],
+    "published": "2026-12-16T12:41:55Z",
+    "categories": [
+      "hep-ph",
+      "hep-ex",
+      "hep-th",
+      "nucl-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26497"
+  },
+  {
     "arxiv_id": "2612.26489",
     "title": "Symmetry Selection Rules for Atomic-Scale Josephson Tunneling in Unconventional Superconductors",
     "abstract": "Atomic-scale Josephson scanning tunneling microscopy provides a phase-sensitive probe of unconventional superconducting pairing symmetry. Here, we establish a general theoretical framework for understanding how crystal and spin symmetries constrain the spatial distribution and harmonic content of Josephson tunneling. We derive symmetry selection rules that determine which Josephson harmonics are forbidden at high-symmetry positions, leading to symmetry-enforced nodal lines and isolated zeros in atomic-scale Josephson patterns. Applying these rules to spin-singlet superconductors on square and honeycomb lattices, we demonstrate how distinct pairing representations, including their orbital and sublattice structures, produce characteristic spatial patterns. For spin-triplet superconductors, spin conservation imposes additional constraints that can suppress odd Josephson harmonics or eliminate the Josephson response entirely, while permitting higher-harmonic tunneling in certain pairing states. Spin--orbit coupling modifies these constraints through combined spin--spatial symmetries, allowing otherwise forbidden Josephson processes. Our results establish the spatial structure and harmonic content of atomic-scale Josephson tunneling as complementary, phase-sensitive signatures for identifying unconventional superconducting pairing symmetries.",
@@ -1866,6 +2103,73 @@
     "url": "https://arxiv.org/abs/2612.26482"
   },
   {
+    "arxiv_id": "2612.26481",
+    "title": "Probing moat regime via baryon number correlations",
+    "abstract": "We propose the momentum-dependent baryon number correlation as a probe of the moat phase, a phase of spatial modulation characterized by a non-monotonic momentum dependence of collective excitations. Baryon number correlations and fluctuations, encoding the off-shell dynamics of the sigma mode, are sensitive not only to the dynamics of the critical end point (CEP) in the QCD phase diagram, but also to the moat behavior. We find that the moat behavior significantly slows the decay of the baryon number correlation with increasing momentum. We also discuss the relation between the femtoscopic correlation function and the baryon number correlation, which offers a way to measure the latter in heavy-ion collisions.",
+    "authors": [
+      "Jing Wu",
+      "Sheng-nan Han",
+      "Shi Yin",
+      "Xiaofeng Luo",
+      "Wei-jie Fu"
+    ],
+    "published": "2026-12-16T12:34:34Z",
+    "categories": [
+      "hep-ph",
+      "nucl-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26481"
+  },
+  {
+    "arxiv_id": "2612.26448",
+    "title": "Visualization of the Sill distribution extended to all partial waves",
+    "abstract": "In high-energy physics, the description of resonances is commonly based on the relativistic Breit-Wigner spectral function. Despite its phenomenological success for a great variety of unstable systems, it fails when it comes to near-threshold resonances. In such cases, the Sill distribution is a possible alternative that incorporates the correct threshold behaviour and fulfils normalization. However, in its original form, it can be applied only to s-wave decays. Its extension to other partial waves was recently put forward; here, some notable features of the corresponding spectral functions are presented.",
+    "authors": [
+      "Krzysztof Kyzioł"
+    ],
+    "published": "2026-12-16T12:12:09Z",
+    "categories": [
+      "hep-ph",
+      "hep-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26448"
+  },
+  {
+    "arxiv_id": "2612.26347",
+    "title": "Probing the crossover to power-law tails in identified-hadron spectra",
+    "abstract": "The crossover from a nearly exponential spectrum to a power-law tail provides a test of nonextensive descriptions of identified hadrons. We compare the Boltzmann--Gibbs, Tsallis and Kaniadakis kernels on common data within each spectrum in \\(pp\\), Au+Au and Pb+Pb, using Bayesian inference, the corrected Akaike information criterion (AICc) and fixed high-momentum holdouts. After removal of the kinematic factor, the Kaniadakis kernel has a convex local inverse slope, compared with the linear slope of the Tsallis kernel. In the ALICE Pb+Pb data at \\(5.02\\TeV\\), Kaniadakis gives lower AICc than Tsallis for nine of ten charged-kaon spectra and all ten proton spectra under each of four error treatments. For pions in the three most central Pb+Pb classes, the high-momentum holdout favors Kaniadakis once the fit cutoff rises from \\(2\\) to \\(3\\GeVc\\), with either statistical errors alone or combined point errors. The selected \\(pp\\) and most peripheral Pb+Pb holdouts favor Tsallis, and the predictive coverage in central Pb+Pb remains limited. Matching the momentum windows at \\(2.76\\) and \\(5.02\\TeV\\) reduces the apparent energy dependence of the kaon and proton deformation parameters.",
+    "authors": [
+      "Ke-Ming Shen",
+      "Yang Liu",
+      "Ben-Wei Zhang"
+    ],
+    "published": "2026-12-16T10:52:21Z",
+    "categories": [
+      "nucl-th",
+      "stat.AP"
+    ],
+    "url": "https://arxiv.org/abs/2612.26347"
+  },
+  {
+    "arxiv_id": "2612.26264",
+    "title": "Probing chiral interactions in deformed nuclei with coupled-cluster theory",
+    "abstract": "Ab initio calculations of atomic nuclei are continuously expanding towards new and increasingly exotic regions of the nuclear chart. In particular, the quest to describe nuclei approaching the neutron dripline has motivated the development of new families of nuclear interactions derived from chiral effective field theory. In this work, we employ state-of-the-art deformed coupled-cluster calculations to investigate the performance of several chiral interactions along the neon isotopic chain, extending towards the neutron dripline. The pronounced quadrupole collectivity in this region, particularly the transition into the island of inversion, provides a stringent and complementary benchmark for nuclear interactions. Our results highlight the importance of collective many-body correlations in assessing the predictive capabilities of chiral interactions and establish deformed nuclei as a valuable testing ground for ab initio nuclear theory.",
+    "authors": [
+      "Mualla Aytekin",
+      "Benjamin Bally",
+      "Alexander Tichai"
+    ],
+    "published": "2026-12-16T09:59:37Z",
+    "categories": [
+      "nucl-th",
+      "cond-mat.str-el",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.26264"
+  },
+  {
     "arxiv_id": "2612.26253",
     "title": "Active Fluids with Renewal Regulated by Relative Signal Changes",
     "abstract": "Renewal in living materials can respond to changes in biochemical signals rather than to their instantaneous levels. We study an isotropic active fluid whose renewal rate responds to the material rate of relative signal change, with feedback from density onto the signal. This feedback can generate oscillations even when density and signal each relax in isolation. With contractility, a stationary density pattern and a standing wave can both be stable at the same parameters on a one-dimensional periodic domain. Near onset, amplitude equations attribute this bistability to mutual suppression of the two modes. Comparing fractional-rate sensing with renewal controlled by the absolute rate of signal change, we find identical linear dispersion relations but shifted nonlinear stability boundaries that can select different stable patterns. How the response to a changing signal depends on its baseline level can therefore alter which patterns are stable without shifting their linear onset.",
@@ -1879,6 +2183,89 @@
       "physics.bio-ph"
     ],
     "url": "https://arxiv.org/abs/2612.26253"
+  },
+  {
+    "arxiv_id": "2612.28490",
+    "title": "Lower critical dimension of the isotropic Lifshitz point from the functional renormalization group",
+    "abstract": "Employing the functional renormalization group, we study the isotropic Lifshitz point of the $\\mathbb{Z}_2$-symmetric scalar field theory below its upper critical dimension $d=8$ and determine its lower critical dimension. We retain all operators of the derivative expansion appropriate for the Lifshitz point up to order $\\mathcal{O}(\\partial^{4})$, i.e.\\ the effective potential and the four field-dependent functions multiplying the two- and four-derivative operators, and we solve the fixed-point equations with their full field dependence. The anomalous dimension is small and negative near $d=8$, as predicted by the two-loop $\\varepsilon$-expansion; it changes sign at $d\\simeq6.29$ and grows to $η\\simeq0.3$ near $d=4$. Optimized by the principle of minimal sensitivity, $η$ is nearly independent of the shape of the regulator. For regulator amplitudes that are too large or too small, the Lifshitz fixed point disappears in folds at regulator-dependent dimensions. Between them lies a window of amplitudes in which the fixed point continues below $d=4$, and its field dimension $Δ_φ$ decreases smoothly down to the resolution limit of our numerics, which does not allow us to reach $Δ_φ=0$ directly. We thus locate the lower critical dimension where $Δ_φ$ vanishes by extrapolation. We find $d_l=3.51^{+0.14}_{-0.03}$ along with $η=0.49^{+0.03}_{-0.14}$ and $ν\\simeq0.33$ at the lower critical dimension. We conjecture that the exact values are rational, i.e. $d_l = 7/2$, $η= 1/2$, and $ν=1/3$.",
+    "authors": [
+      "Konrad Kockler",
+      "Vladimir V. Skokov"
+    ],
+    "published": "2026-12-16T09:33:07Z",
+    "categories": [
+      "hep-th",
+      "hep-ph",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.28490"
+  },
+  {
+    "arxiv_id": "2612.26196",
+    "title": "Low-lying spectroscopy of 19O and the neutron p-sd gap in 20O",
+    "abstract": "The one-neutron removal transfer reaction 20O(d,t)19O has been performed to study spectroscopy of 19O and to reconstruct effective single-particle energies (ESPEs) in 20O. Eleven states were populated in 19O: two carry significant sd-shell strength, and the remaining ones are neutron 0p-hole states. The total strengths of the neutron 1s1/2, 0d5/2 and 0p1/2 orbitals were located, while only 26(3)% of the 0p3/2 strength was measured. This enabled reconstruction of ESPEs and determination of the N = 14 (2.8(2) MeV) and N = 8 (8.3(5) MeV) gaps, and a lower limit of the N = 6 (2.8(6) MeV) gap, in 20O. To better reproduce our experimental results, shell-model calculations performed with the state-of-the-art SFO-tls interaction required more attractive (by -0.125 MeV) p - sd neutron-neutron monopole matrix elements, producing a 2.25 MeV smaller N = 8 shell closure for oxygen isotopes.",
+    "authors": [
+      "M. Lozano-González",
+      "B. Fernández-Domínguez",
+      "J. Lois-Fuentes",
+      "T. Roger",
+      "F. Delaunay",
+      "I. Blanco-Calviño",
+      "O. Sorlin",
+      "T. Otsuka",
+      "T. Suzuki",
+      "N. L. Achouri",
+      "M. Caamaño",
+      "C. Cabo",
+      "L. Caceres",
+      "A. Candiello",
+      "A. Cassisa",
+      "A. Ceulemans",
+      "Q. Delignac",
+      "J. A. Dueñas",
+      "D. Fernández-Fernández",
+      "S. Fracassetti",
+      "J. Giovinazzo",
+      "S. Grévy",
+      "G. F. Grinyer",
+      "V. Guimaraes",
+      "O. Kamalou",
+      "T. Kurtukian-Nieto",
+      "M. B. Latiff",
+      "B. Mauss",
+      "C. Nicolle",
+      "A. Ortega-Moral",
+      "J. Pancin",
+      "J. Piot",
+      "O. Poleshchuk",
+      "R. Raabe",
+      "D. Ramos",
+      "D. Regueira-Castro",
+      "X. Roca-Maza",
+      "A. M. Sánchez-Benítez",
+      "J. -C. Thomas",
+      "M. Vandebrouck",
+      "J. C. Zamora"
+    ],
+    "published": "2026-12-16T09:13:47Z",
+    "categories": [
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.26196"
+  },
+  {
+    "arxiv_id": "2612.26189",
+    "title": "Phase selection and the trace anomaly in color-superconducting quark stars within an RG-consistent NJL model",
+    "abstract": "The effect of competition between color-superconducting phases on the trace anomaly of quark matter in compact stars is examined. Three-flavor matter in bare quark stars is described by a renormalization-group-consistent Nambu--Jona-Lasinio model, with the stellar surface defined by vanishing pressure at finite density. Relative weights are assigned to points on a grid of vector and diquark coupling ratios using multimessenger observations, subject to the requirement $M_{\\max}>2\\,M_\\odot$. From the tabulated models, 43 pairs are identified with similar radii and tidal deformabilities at $1.4\\,M_\\odot$ and similar maximum masses. The normalized trace anomaly at $ε=600~{\\rm MeV\\,fm^{-3}}$ is denoted by $Δ_{600}$. The largest absolute difference in $Δ_{600}$ within a matched pair is 0.1173 on the tabulated branches. For this pair, the transition between the two-flavor color-superconducting and color-flavor-locked phases is reconstructed using a Maxwell construction. The difference is reduced to 0.0058, and both reconstructed maximum masses fall below $2\\,M_\\odot$. On the original grid, the weighted median of $Δ_{600}$ is 0.0996, with a central 68\\% interval of $[0.0775,0.1157]$. Four grid points whose reconstructed maximum masses fall below the threshold are then excluded. With the tabulated branches and relative weights retained for the remaining points, the 84th percentile of the energy density at which $Δ$ first reaches zero rises from 2029 to $2197~{\\rm MeV\\,fm^{-3}}$. Thus, the trace-anomaly difference and the mass classification of the matched pair are both affected by phase reconstruction, while the median and central 68\\% interval of $Δ_{600}$ are preserved at the quoted precision when the four points are excluded.",
+    "authors": [
+      "Wen-Jie Xie",
+      "Cheng-Jun Xia"
+    ],
+    "published": "2026-12-16T09:09:50Z",
+    "categories": [
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26189"
   },
   {
     "arxiv_id": "2612.26138",
@@ -1971,6 +2358,23 @@
     "url": "https://arxiv.org/abs/2612.26056"
   },
   {
+    "arxiv_id": "2612.26044",
+    "title": "Nucleon, Roper and $N(1535)$ resonances in vacuum and a dense medium",
+    "abstract": "We investigate the masses and residues of the nucleon ground state $N(939)$, the Roper resonance $N(1440)$, interpreted as its first radial excitation, and the negative-parity resonance $N(1535)$, interpreted as its first orbital excitation, in vacuum and in cold, isospin-symmetric nuclear matter using QCD sum rules with the general nucleon interpolating current. Both parities are included in the hadronic representation, and the in-medium quark, gluon and mixed condensates, as well as the vector self-energy, are taken into account. The three states are extracted successively with state-dependent continuum thresholds, and the working windows of the Borel parameter, the continuum thresholds and the mixing parameter of the current are fixed from the standard criteria of the method. At the Ioffe point of the mixing parameter ($β=-1$), the vacuum masses of $N(939)$, $N(1440)$ and $N(1535)$ agree with the experimental values to within about $7\\%$, $2\\%$ and $1\\%$, respectively. At nuclear saturation density the masses are reduced by about $22\\%$, $18\\%$ and $17\\%$, and the residues by about $13\\%$, $4\\%$ and $3\\%$, so that the relative reduction is somewhat smaller for the Roper resonance and $N(1535)$ than for the ground state, although this difference lies within the uncertainties. We also provide simple parametrizations of the density dependence of these quantities. The mass splitting between $N(1535)$ and $N(939)$ decreases only slightly, from about $0.51$ to $0.47~\\mathrm{GeV}$, a change that lies within the uncertainties and is therefore compatible with, but does not establish, a partial restoration of chiral symmetry.",
+    "authors": [
+      "M. Shekari Tousi",
+      "N. Er",
+      "K. Azizi"
+    ],
+    "published": "2026-12-16T07:22:47Z",
+    "categories": [
+      "hep-ph",
+      "hep-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26044"
+  },
+  {
     "arxiv_id": "2612.26022",
     "title": "Mechanics of vesicle budding with finite interface width: Abrupt neck closure at a fold",
     "abstract": "Phase separation on a membrane can drive budding through the line tension of the domain boundary. In most theories this boundary is a line of zero width, and its line tension can constrict the neck between the domain and the rest of the vesicle continuously down to zero radius. Real domain boundaries, however, are diffuse interfaces of finite width, and how such an interface closes a neck remains open. We address this question by coupling Helfrich bending to a Flory-Huggins free energy with a square-gradient term at zero spontaneous curvature. As phase separation strengthens, the neck radius decreases faster than the interface width, so the interface eventually becomes wider than the neck. For narrow interfaces the neck still closes nearly continuously, whereas for wider interfaces a stable open-neck bud persists up to a fold bifurcation, where the energy barrier protecting it vanishes and the neck closes abruptly. For still wider interfaces the vesicle buds directly from a pear shape. Using a reduced model, we trace this fold to the force with which the interface constricts the neck. For a sharp interface this force is independent of the neck radius, whereas for a finite-width interface it is non-monotonic, with a minimum where the neck radius and the interface width are comparable.",
@@ -1983,6 +2387,35 @@
       "cond-mat.soft"
     ],
     "url": "https://arxiv.org/abs/2612.26022"
+  },
+  {
+    "arxiv_id": "2612.26016",
+    "title": "Symmetry Energy Effects on Dense Matter and Neutron Stars",
+    "abstract": "We investigate the effects of the nuclear symmetry-energy slope parameter $L$ on neutron-star properties using the NL3L family of relativistic mean-field (RMF) models. We examine the mass-radius relations, hadron-quark pasta structures, and thermal profiles of isentropic protoneutron stars. The results show that the mass and radial extent of the hadron-quark mixed phase increase with $L$ over the range considered, while the predicted mixed-phase properties depend strongly on the treatment of finite-size effects. We further compare temperature profiles of isentropic matter under neutrino-free conditions and at a fixed lepton fraction $Y_L=0.4$. In neutrino-free matter, the NL3 model predicts lower temperatures than NL3L-50, whereas the two models yield similar temperature profiles at $Y_L=0.4$. These findings demonstrate that the effects of $L$ extend beyond global neutron-star properties to internal phase structures and thermal properties, with the thermal response depending on the lepton conditions.",
+    "authors": [
+      "Xuhao Wu",
+      "Min Ju",
+      "Hong Shen"
+    ],
+    "published": "2026-12-16T06:59:25Z",
+    "categories": [
+      "nucl-th",
+      "astro-ph.HE"
+    ],
+    "url": "https://arxiv.org/abs/2612.26016"
+  },
+  {
+    "arxiv_id": "2612.26005",
+    "title": "Comment on \"Parton-Hadron-Quantum-Molecular Dynamics (PHQMD) - A Novel Microscopic N-Body Transport Approach for Heavy-Ion Collisions, Dynamical Cluster Formation and Hypernuclei Production\"",
+    "abstract": "J. Aichelin et al. (arXiv:1907.03860) compared soft- and hard-EoS PHQMD calculations with experimental hadronic observables in central heavy-ion collisions from SIS to RHIC, including rapidity distributions and $m_T$- or $p_T$-spectra of protons, antiprotons, pions, kaons, and (anti-)Lambda hyperons. They also compared light-cluster production ($p$, $d$, $t$, $^3$He, and $^4$He) with data at $\\sqrt{s_{NN}} = 4.8$ GeV and reported \"good agreement\". We tested this claim using a $χ^2$ goodness-of-fit test. Both versions of PHQMD exhibit statistically significant discrepancies with experimental data, with p-values below 0.001 for the complete set of considered data at all energies except $\\sqrt{s_{NN}} = 11.5$ GeV, where the hard-EoS version gives $p = 1.00$, indicating no statistically significant discrepancy according to the test. Nevertheless, we regard both versions as good phenomenological models: their predictions reproduce the characteristic scales of the observables to within roughly one order of magnitude and capture the main trends in their kinematic dependence. Such qualitative criteria remain important when statistically satisfactory agreement is not achieved; quantitative tests help assess model improvements and compare competing approaches. We also compare the energy dependence of the p-values for both PHQMD versions and PHSD in the SIS-AGS range. For all three calculations, the p-values increase by about 200 orders of magnitude between $\\sqrt{s_{NN}} = 3.3$ and 4.3 GeV, reaching a plateau at $\\sqrt{s_{NN}} = 4.3$ GeV. At 3.8 GeV, soft-EoS PHQMD has the highest p-value, whereas hard-EoS PHQMD performs better at lower and higher energies. These energy-dependent features were not identified in the original paper, which presented only a qualitative comparison.",
+    "authors": [
+      "V. A. Kizka"
+    ],
+    "published": "2026-12-16T06:52:07Z",
+    "categories": [
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.26005"
   },
   {
     "arxiv_id": "2612.25984",
@@ -2035,6 +2468,61 @@
     "url": "https://arxiv.org/abs/2612.25809"
   },
   {
+    "arxiv_id": "2612.25771",
+    "title": "Three-Body Structure and Decay of the $\\pidt$ Molecular Ground State",
+    "abstract": "We use the nonadiabatic three-body Gaussian Expansion Method to study the intrinsic decay of the $π^-dt$ molecular ground state. This system provides a controlled few-body setting in which $π^-$-nucleus absorption and $d$-$t$ fusion can be investigated within a unified framework. The $d$-$t$ optical potentials are constrained by the low-energy fusion $S$ factor. Purely absorptive $πd$ and $πt$ optical potentials are separately calibrated to the corresponding pionic-atom $1s$ widths, and five parameterizations of each interaction sector are examined. For the representative potentials, the separately calculated molecular $πd$ and $πt$ absorption widths are 0.6425 and 0.6146 eV, respectively, about 55% and 60% of the corresponding atomic $1s$ widths. Pion absorption dominates the decay even with this reduction. The full complex eigenvalue gives a width of 1.2490 eV and a lifetime of $5.27\\times10^{-16}$ s. The $d$-$t$ fusion rate is about ten times that in the $dtμ$ ground state, yet the estimated fusion branching fraction is only $6.51\\times10^{-3}$.",
+    "authors": [
+      "Qian-Hui Li",
+      "Zhao-Yang Wu",
+      "Qian Wu",
+      "Zhu-Fang Cui"
+    ],
+    "published": "2026-12-16T02:35:50Z",
+    "categories": [
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.25771"
+  },
+  {
+    "arxiv_id": "2612.25767",
+    "title": "Global Analysis of Nuclear Parton Distribution Functions",
+    "abstract": "This review surveys the theoretical framework and experimental inputs underpinning modern global analyses of proton and nuclear parton distribution functions (PDFs). We begin by introducing the fundamental theoretical concepts, including QCD factorization, sum rules, and scale evolution. We then survey the diverse experimental processes that constrain the individual quark and gluon distributions. Next, we present representative results from nuclear PDF analyses and discuss the associated theoretical and experimental uncertainties. Finally, we conclude with an outlook on future developments in the field, including anticipated advances from upcoming facilities such as the HL-LHC and the EIC.",
+    "authors": [
+      "Tomas Ježo",
+      "Aleksander Kusina",
+      "Fredrick Olness"
+    ],
+    "published": "2026-12-16T02:32:21Z",
+    "categories": [
+      "hep-ph",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.25767"
+  },
+  {
+    "arxiv_id": "2612.25740",
+    "title": "Cosmic-ray test of a prototype detector array with SiPM-ASIC readout for the Advanced Multi-neutron Detector Array (AMDA)",
+    "abstract": "High-resolution and high-efficiency neutron detector arrays based on plastic scintillators are indispensable tools for investigating exotic nuclear structures and neutron correlations near the neutron drip line. A prototype detector array for the Advanced Multi-neutron Detector Array (AMDA) was constructed using BC408 plastic scintillators read out at both ends by multiple silicon photomultipliers (SiPMs) together with ASIC-based electronics. Position calibration and performance evaluation were conducted using cosmic rays. The results show that averaging the timing signals from multiple SiPMs coupled to the same end of each plastic scintillator bar significantly improves the timing and position resolutions of the detector unit. By averaging the signals from four SiPMs at one end, the best single-end timing resolution reached 93(2) ps and the best position resolution reached 0.98(2) cm. Key detector parameters, including the signal-propagation velocity and the attenuation length, were also determined. These results provide a sound technical basis for the future construction of large-scale multi-neutron detector arrays.",
+    "authors": [
+      "Cheng Wang",
+      "Zaihong Yang",
+      "Zhongtao Shen",
+      "Hao Liu",
+      "Jinning Li",
+      "Chengjun Zhang",
+      "Qite Li",
+      "Jiawei Bian",
+      "Zeyu Du",
+      "Kaijie Zhou"
+    ],
+    "published": "2026-12-16T01:57:27Z",
+    "categories": [
+      "physics.ins-det",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.25740"
+  },
+  {
     "arxiv_id": "2612.25676",
     "title": "Viscoelastic description of Langmuir mode and its negative dispersion in one-component plasma",
     "abstract": "A viscoelastic approach that describes the long-wavelength dispersion of the Langmuir mode in the classical one-component plasma (OCP) is presented. The main objective of this simple approach is to correctly capture the onset of negative dispersion at the crossover between ideal plasma (gas-like) and strongly coupled plasma (liquid-like) dynamics. In this regime, known as the Frenkel crossover, the bulk and shear relaxation times are comparable with the oscillation period, and neither purely viscous nor elastic responses are appropriate. The proposed viscoelastic approach predicts the onset of negative dispersion with remarkable precision. Its accuracy in weak- and strong-coupling regimes, advantage over previous approaches, and potential relevance to other fluids are briefly discussed.",
@@ -2065,6 +2553,23 @@
     "url": "https://arxiv.org/abs/2612.25618"
   },
   {
+    "arxiv_id": "2612.25598",
+    "title": "Pion Femtoscopy in Hybrid Simulations for the Beam Energy Scan and the QCD Critical Point",
+    "abstract": "We investigate pion femtoscopy in central Au+Au collisions at RHIC Beam Energy Scan (BES) energies using the event-by-event hybrid model Smeared AMPT + PRAIA + BQSsampler + SMASH. We consider four equations of state from the BEST Collaboration, one with a smooth crossover and three with a critical point in the 3D Ising universality class with different parametrizations, together with critical scaling of the bulk viscosity. With the model constrained by experimental data, the HBT radii extracted from Gaussian and Lévy fits are compatible with the STAR BES data within experimental uncertainties, and the Lévy index remains stable at $α\\approx 1.7$-$1.8$ across $\\sqrt{s_{NN}}$ and $\\langle m_T \\rangle$. We find a weak nonmonotonic energy dependence of $R_o^2-R_s^2$ at higher $\\langle m_T \\rangle$ even with the crossover-only equation of state, suggesting that such behavior does not by itself require a critical point, although the pronounced enhancement observed at low transverse mass is not reproduced. No appreciable differences are observed between the equations of state in the femtoscopic observables investigated. The same holds for the radii obtained at the switching hypersurface and after resonance decays, indicating that any signal of the critical point is already absent before the hadronic transport stage rather than being washed out by it. This is consistent with the average hydrodynamic trajectories, which pass through the crossover region without reaching the vicinity of the critical point. These results motivate further studies at lower collision energies, particularly in the high baryon-density region accessible, for example, through fixed-target experiments.",
+    "authors": [
+      "Vinícius S. Franção",
+      "Kevin P. Pala",
+      "André V. Giannini",
+      "Frédérique Grassi"
+    ],
+    "published": "2026-12-15T23:05:59Z",
+    "categories": [
+      "nucl-th",
+      "hep-ph"
+    ],
+    "url": "https://arxiv.org/abs/2612.25598"
+  },
+  {
     "arxiv_id": "2612.25588",
     "title": "A growth number controls topological defect states in dense assemblies of semiflexible polymers",
     "abstract": "We show that a single dimensionless growth number controls the topological defect states of dense assemblies of growing semiflexible polymers. The growth number compares the bending relaxation time of a polymer with its growth time. Using Langevin dynamics simulations of growing actin filaments without molecular motors, we find that polymerization forces alone sort polar filaments into a nematic phase. Growing ends accumulate at the cores of half-integer defects. Faster growth generates an expansile pressure that buckles filaments. This pressure kinetically traps integer ($+1$) defects, such as spirals and targets, and bound pairs of +1/2 defects. The boundaries between defect-poor, half-integer, and integer defect states are lines of constant growth number. Across growth rates and persistence lengths, the number of half-integer defects collapses onto a single curve, with a measured exponent close to the theoretical prediction of 1/3. Molecular motors lower the barrier for defect nucleation, amplifying the effect of growth.",
@@ -2079,6 +2584,21 @@
       "physics.bio-ph"
     ],
     "url": "https://arxiv.org/abs/2612.25588"
+  },
+  {
+    "arxiv_id": "2612.25512",
+    "title": "Double Helix Level Scheme of $^{170}$Yb Nucleus: The Mesoscopic Paradigm",
+    "abstract": "The Double Helix representation of nuclear rotational states, previously developed for odd-mass nuclei, is extended to the even-even nucleus $^{170}$Yb. The experimentally established rotational structures are reorganized into a Double Helix Level Scheme (DHLS) on the basis of regularities in the observed $γ$-ray transition energies and their reduction to an idealized rotational ensemble characterized by a common energy granularity, a hitherto overlooked experimental property that we termed Repeatability. The successful construction of the DHLS for $^{170}$Yb provides an important test of the generality of the approach beyond odd-mass nuclei and establishes a methodological basis for systematic investigations of nuclear rotational structures. Our generalized Bohr--Mottelson parametrization underlying the construction separates the rotational dynamics into macroscopic ($2I$), mesoscopic ($k$), and microscopic ($k'$) contributions. The extension to $^{170}$Yb supports the interpretation of the Double Helix as the average semiclassical mesoscopic metatrajectory of the collective rotational motion of bulk nuclear matter, intermediate between microscopic intrinsic dynamics and the macroscopic collective rotor description. The resulting geometrical construction exhibits a remarkable correspondence with signature and parity quantum numbers, with each helix accommodating two complementary signature--parity combinations, suggesting a deeper physical organization. The results further motivate extending the Double Helix Level Schemes over many cases. Such a \"cartography\" of nuclear rotation may reveal mesoscopic and microscopic regularities that are not readily apparent in conventional level schemes and may ultimately provide new empirical constraints for microscopic descriptions of nuclear rotational motion.",
+    "authors": [
+      "Ninel Nica",
+      "Emilian M. Nica"
+    ],
+    "published": "2026-12-15T21:32:38Z",
+    "categories": [
+      "nucl-th",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.25512"
   },
   {
     "arxiv_id": "2612.25408",
@@ -2125,6 +2645,41 @@
       "cond-mat.mes-hall"
     ],
     "url": "https://arxiv.org/abs/2612.25354"
+  },
+  {
+    "arxiv_id": "2612.25336",
+    "title": "Mössbauer Emission Beating and Phase Modulation by Ultralight Scalar and Axion-like Dark Matter",
+    "abstract": "We investigate new detection schemes for scalar and axion-like ultralight dark matter (ULDM) modulated decay of excited Mössbauer nuclei. The oscillating dark matter field shifts nuclear energy levels and thereby modulates the emitted photons. We perform a semi-quantum calculation of the modulated decay process, and the dark matter signal in the emitted photons comes in two-fold: When the photon emission depends on the photon energy, the decay rate exhibits quantum beats in the time domain that is suppressed by the dark matter mass. In addition, the phase modulation of the emitted photons can be revealed as the periodic motion of interference fringes with interferometry measurements. We propose a phase-resolving interferometry scheme, and demonstrate that the sensitivity to the scalar ULDM coupling to photon, gluon, and quark can reach $10^{-40}\\text{--}10^{-20}\\,\\text{GeV}^{-1}$ for ULDM masses below $10^{-11}\\,\\text{eV}$, respectively; while the sensitivity to the axion-like ULDM coupling to nucleons can reach $10^{-12}\\text{--}10^{-9}\\,\\text{GeV}^{-1}$ for masses below $10^{-17}\\,\\text{eV}$. This study open a new avenue of phase-resolving measurement for ULDM search at high energy synchrotron photon source facilities.",
+    "authors": [
+      "Haoming Nie",
+      "Yu Gao",
+      "Wei Xu",
+      "Huaqiao Zhang"
+    ],
+    "published": "2026-12-15T19:01:41Z",
+    "categories": [
+      "hep-ph",
+      "hep-ex",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.25336"
+  },
+  {
+    "arxiv_id": "2612.25323",
+    "title": "Baryons of Arbitrary Spin: Covariant Three-Quark Amplitudes and Partial Waves",
+    "abstract": "We construct two complete orthonormal bases for three-quark Faddeev amplitudes of arbitrary spin $J=n+\\tfrac12$. For each parity and flavor tensor, Gram-Schmidt orthogonalization yields all $64(n+1)$ positive-energy Dirac-Lorentz covariants in closed form. A novel spherical-tensor construction resolves the same amplitude into components of definite total quark spin $s$ and orbital angular momentum $\\ell$ in the baryon rest frame. This model-independent decomposition reveals identical multiplicities for opposite parities in every $(s,\\ell)$ sector at fixed $J$. These results open the way to a unified three-quark description of the spectrum and internal structure of high-spin nucleon resonances.",
+    "authors": [
+      "Chen Chen"
+    ],
+    "published": "2026-12-15T19:00:10Z",
+    "categories": [
+      "hep-ph",
+      "hep-lat",
+      "hep-th",
+      "nucl-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.25323"
   },
   {
     "arxiv_id": "2612.25309",
@@ -2178,5 +2733,681 @@
       "cond-mat.soft"
     ],
     "url": "https://arxiv.org/abs/2612.24793"
+  },
+  {
+    "arxiv_id": "2612.24116",
+    "title": "$J/ψ$ production at very low transverse momentum in Au+Au collisions at $\\sqrt{s_{\\mathrm{NN}}}=200$ GeV through the dimuon channel at STAR",
+    "abstract": "Enhancements of $J/ψ$ production at very low transverse momentum ($p_{\\mathrm{T}} < 0.2$ GeV/$c$) above the expected yields from hadronic interactions have been observed in peripheral A+A collisions by the STAR experiment through the dielectron channel. They are widely interpreted as originating from coherent photon-nucleus interactions. In this paper, measurements of very low $p_{\\mathrm{T}}$ $J/ψ$ production in peripheral Au+Au collisions at $\\sqrt{s_{\\mathrm{NN}}} = 200$ GeV through the dimuon decay channel are presented. Significant enhancements in $J/ψ$ yields are observed, similar to previous dielectron results. The excess yields do not exhibit a strong dependence on collision centrality within uncertainties. Comparison to calculations based on the equivalent photon approximation slightly favors the scenario that only spectator nucleons participate in the coherent photon-nuclear interactions.",
+    "authors": [
+      " STAR Collaboration",
+      "B. E. Aboona",
+      "J. Adam",
+      "G. Agakishiev",
+      "I. Aggarwal",
+      "M. M. Aggarwal",
+      "Z. Ahammed",
+      "A. Aitbayev",
+      "I. Alekseev",
+      "E. Alpatov",
+      "A. K. Alshammri",
+      "A. Aparin",
+      "E. C. Aschenauer",
+      "S. Aslam",
+      "J. Atchison",
+      "G. S. Averichev",
+      "V. Bairathi",
+      "X. Bao",
+      "P. Barik",
+      "K. Barish",
+      "S. Behera",
+      "D. Berezovska",
+      "P. Bhagat",
+      "A. Bhasin",
+      "S. Bhatta",
+      "I. G. Bordyuzhin",
+      "J. D. Brandenburg",
+      "A. V. Brandin",
+      "C. Broodo",
+      "X. Z. Cai",
+      "H. Caines",
+      "M. Calder{ó}n~de~la~Barca~S{á}nchez",
+      "D. Cebra",
+      "J. Ceska",
+      "I. Chakaberia",
+      "Y. S. Chang",
+      "Z. Chang",
+      "A. Chatterjee",
+      "D. Chen",
+      "J. H. Chen",
+      "L. Chen",
+      "Q. Chen",
+      "W. Chen",
+      "Z. Chen",
+      "J. Cheng",
+      "Y. Cheng",
+      "W. Christie",
+      "X. Chu",
+      "S. Corey",
+      "H. J. Crawford",
+      "G. Dale-Gau",
+      "D. De Souza Lemos",
+      "T. G. Dedovich",
+      "I. M. Deppner",
+      "A. A. Derevschikov",
+      "A. Deshpande",
+      "A. Dhamija",
+      "A. Dimri",
+      "P. Dixit",
+      "X. Dong",
+      "J. L. Drachenberg",
+      "E. Duckworth",
+      "J. C. Dunlop",
+      "Y. S. El-Feky",
+      "J. Engelage",
+      "G. Eppley",
+      "S. Esumi",
+      "O. Evdokimov",
+      "O. Eyser",
+      "B. Fan",
+      "Y. Fang",
+      "R. Fatemi",
+      "S. Fazio",
+      "H. Feng",
+      "Y. Feng",
+      "E. Finch",
+      "Y. Fisyak",
+      "F. A. Flor",
+      "B. Fu",
+      "T. Fu",
+      "T. Gao",
+      "Y. Gao",
+      "G. Garcia",
+      "F. Geurts",
+      "A. Gibson",
+      "A. Giri",
+      "K. Gopal",
+      "X. Gou",
+      "D. Grosnick",
+      "A. Gu",
+      "J. Gu",
+      "A. Gupta",
+      "A. Hamed",
+      "R. J. Hamilton",
+      "C. Han",
+      "J. Han",
+      "X. Han",
+      "Y. Hao",
+      "M. D. Harasty",
+      "J. W. Harris",
+      "M. C. Harvey",
+      "L. B. Havener",
+      "X. H. He",
+      "C. Hu",
+      "Q. Hu",
+      "Y. Hu",
+      "Z. Hu",
+      "H. Huang",
+      "H. Z. Huang",
+      "S. L. Huang",
+      "Y. Huang",
+      "Y. Huang",
+      "Y. Huang",
+      "Y. Ichikawa",
+      "M. Isshiki",
+      "W. W. Jacobs",
+      "A. Jalotra",
+      "C. Jena",
+      "Y. Ji",
+      "J. Jia",
+      "X. Jiang",
+      "C. Jin",
+      "Y. Jin",
+      "N. Jindal",
+      "X. Ju",
+      "E. G. Judd",
+      "S. Kabana",
+      "D. Kalinkin",
+      "J. Kang",
+      "K. Kang",
+      "A. R. Kanuganti",
+      "D. Kapukchyan",
+      "K. Kauder",
+      "D. Keane",
+      "A. Kechechyan",
+      "M. Kesler",
+      "M. Khan",
+      "A. Khanal",
+      "A. Khanal",
+      "J. Kim",
+      "A. Kiselev",
+      "A. G. Knospe",
+      "L. Kochenda",
+      "Y. Kong",
+      "A. A. Korobitsin",
+      "B. Korodi",
+      "A. Yu. Kraeva",
+      "P. Kravtsov",
+      "L. Kumar",
+      "M. C. Labonte",
+      "R. Lacey",
+      "J. M. Landgraf",
+      "C. Larson",
+      "A. Lebedev",
+      "R. Lednicky",
+      "J. H. Lee",
+      "Y. H. Leung",
+      "C. Li",
+      "D. Li",
+      "H-S. Li",
+      "H. Li",
+      "H. Li",
+      "H. Li",
+      "W. Li",
+      "X. Li",
+      "X. Li",
+      "Y. Li",
+      "Z. Li",
+      "Z. Li",
+      "X. Liang",
+      "T. Lin",
+      "Y. Lin",
+      "C. Liu",
+      "G. Liu",
+      "H. Liu",
+      "L. Liu",
+      "L. Liu",
+      "P. Liu",
+      "Z. Liu",
+      "T. Ljubicic",
+      "O. Lomický",
+      "E. M. Loyd",
+      "T. Lu",
+      "J. Luo",
+      "X. F. Luo",
+      "V. B. Luong",
+      "L. Ma",
+      "R. Ma",
+      "Y. G. Ma",
+      "N. Magdy",
+      "R. Manikandhan",
+      "S. Margetis",
+      "O. Matonoha",
+      "P. Mccallips",
+      "K. Menduli",
+      "K. Mi",
+      "N. G. Minaev",
+      "B. Mohanty",
+      "B. Mondal",
+      "M. M. Mondal",
+      "I. Mooney",
+      "D. A. Morozov",
+      "M. I. Nagy",
+      "C. J. Naim",
+      "A. S. Nain",
+      "J. D. Nam",
+      "M. Nasim",
+      "H. Nasrulloh",
+      "K. Nayak",
+      "E. Nedorezov",
+      "J. M. Nelson",
+      "M. Nie",
+      "G. Nigmatkulov",
+      "T. Niida",
+      "L. V. Nogach",
+      "T. Nonaka",
+      "G. Odyniec",
+      "A. Ogawa",
+      "S. Oh",
+      "V. A. Okorokov",
+      "K. Okubo",
+      "B. S. Page",
+      "M. Pal",
+      "S. Pal",
+      "A. Pandav",
+      "A. Panday",
+      "A. K. Pandey",
+      "G. Pandey",
+      "Y. Panebratsev",
+      "T. Pani",
+      "A. Paul",
+      "S. Paul",
+      "C. Perkins",
+      "S. Ping",
+      "I. D. Ponce Pinto",
+      "M. Posik",
+      "E. Pottebaum",
+      "A. Povarov",
+      "A. Praharaj",
+      "S. Prodhan",
+      "T. L. Protzman",
+      "N. K. Pruthi",
+      "Y. Qi",
+      "Z. Qin",
+      "H. Qiu",
+      "S. K. Radhakrishnan",
+      "A. Rana",
+      "R. L. Ray",
+      "C. W. Robertson",
+      "O. V. Rogachevsky",
+      "M. A. Rosales Aguilar",
+      "J. F. Ross",
+      "L. Ruan",
+      "A. K. Sahoo",
+      "N. R. Sahoo",
+      "H. Sako",
+      "S. Salur",
+      "S. S. Sambyal",
+      "E. Samigullin",
+      "D. T. Samuel",
+      "J. K. Sandhu",
+      "S. Sato",
+      "B. C. Schaefer",
+      "B. R. Schweid",
+      "J. Seger",
+      "R. Seto",
+      "N. Shah",
+      "E. Shahaliev",
+      "P. V. Shanmuganathan",
+      "T. Shao",
+      "M. Sharma",
+      "N. Sharma",
+      "R. Sharma",
+      "S. R. Sharma",
+      "A. I. Sheikh",
+      "D. Shen",
+      "D. Y. Shen",
+      "K. Shen",
+      "Y. Shen",
+      "S. Shi",
+      " Shilpa",
+      "E. Shulga",
+      "F. Si",
+      "J. Singh",
+      "S. Singha",
+      "P. Sinha",
+      "M. J. Skoby",
+      "Y. Söhngen",
+      "Y. Song",
+      "T. D. S. Stanislaus",
+      "M. Strikhanov",
+      "Y. Su",
+      "X. Sun",
+      "Y. Sun",
+      "B. Surrow",
+      "D. N. Svirida",
+      "A. C. Tamis",
+      "Z. Tan",
+      "A. H. Tang",
+      "Z. Tang",
+      "A. Tanner",
+      "A. Taranenko",
+      "T. Tarnowsky",
+      "M. F. Taseer",
+      "J. H. Thomas",
+      "A. Timofeev",
+      "D. Tlusty",
+      "M. V. Tokarev",
+      "D. Torres-Valladares",
+      "O. D. Tsai",
+      "C. Y. Tsang",
+      "Z. Tu",
+      "J. E. Tyler",
+      "T. Ullrich",
+      "D. G. Underwood",
+      "G. Van Buren",
+      "A. N. Vasiliev",
+      "F. Videbæk",
+      "S. Vokal",
+      "S. A. Voloshin",
+      "C. Wang",
+      "F. Wang",
+      "G. Wang",
+      "G. Wang",
+      "J. S. Wang",
+      "J. Wang",
+      "K. Wang",
+      "X. Wang",
+      "Y. Wang",
+      "Y. Wang",
+      "Y. Wang",
+      "Y. T. Wang",
+      "Z. Wang",
+      "Z. Wang",
+      "J. C. Webb",
+      "P. C. Weidenkaff",
+      "G. D. Westfall",
+      "H. Wieman",
+      "G. Wilks",
+      "S. W. Wissink",
+      "C. P. Wong",
+      "J. Wu",
+      "M. Wu",
+      "X. Wu",
+      "X. Wu",
+      "X. Wu",
+      "X. Zhang",
+      "B. Xi",
+      "Y. Xiang",
+      "Y. Xiao",
+      "Z. G. Xiao",
+      "G. Xie",
+      "W. Xie",
+      "H. Xu",
+      "N. Xu",
+      "Q. H. Xu",
+      "X. Xu",
+      "Y. Xu",
+      "Y. Xu",
+      "Y. Xu",
+      "Z. Xu",
+      "T. Yamamoto",
+      "G. Yan",
+      "Z. Yan",
+      "C. Yang",
+      "Q. Yang",
+      "S. Yang",
+      "Y. Yang",
+      "Z. Ye",
+      "Z. Ye",
+      "L. Yi",
+      "W. Yuan",
+      "Z. Yuan",
+      "Z. Pan",
+      "W. Zha",
+      "C. Zhang",
+      "D. Zhang",
+      "J. Zhang",
+      "K. Zhang",
+      "L. A. Zhang",
+      "S. Zhang",
+      "W. Zhang",
+      "X. Zhang",
+      "Y. Zhang",
+      "Y. Zhang",
+      "Y. Zhang",
+      "Y. Zhang",
+      "Z. Zhang",
+      "Z. Zhang",
+      "F. Zhao",
+      "J. Zhao",
+      "Y. Zhao",
+      "G. Zheng",
+      "Z. Zheng",
+      "B. Zhou",
+      "C. Zhu",
+      "X. Zhu",
+      "M. Zyzak"
+    ],
+    "published": "2026-12-15T09:49:45Z",
+    "categories": [
+      "nucl-ex",
+      "hep-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.24116"
+  },
+  {
+    "arxiv_id": "2612.23329",
+    "title": "Scaling models for the EMC effect and its isospin dependence",
+    "abstract": "While the EMC effect has historically been parameterized as a function of nuclear mass or average nuclear density, modern calculations and new measurements of the A dependence in light nuclei suggest a more complicated connection to nuclear structure. The observation that the EMC effect scales with the contribution of short-range correlations in nuclei suggests that there may also be a flavor dependence to the EMC effect, which has generally been neglected. In this paper, we take a variety of simple hypotheses for the origin of the EMC effect and evaluate their impact in light nuclei using ab initio nuclear structure calculations. From this, we can predict both the A dependence of the EMC effect in light nuclei and the isospin dependence for each of these hypotheses. These provide an estimate of the range of potential flavor-dependent effects in nuclear pdfs, as well as predictions that can be tested using recent measurements of a range of light nuclei. We find that multiple models predict very similar results for the EMC effect in stable and even unstable light nuclei, making it difficult to separate these different physical pictures. However, while the overall EMC effect of these models is very similar, they make very different predictions for the flavor-asymmetry of the EMC effect, providing a way to distinguish between different underlying mechanisms, and the possibility of explaining the underlying cause of the correlation between the EMC effect and SRCs.",
+    "authors": [
+      "Abhyuday Sharda",
+      "John Arrington",
+      "Nadia Fomin",
+      "David Gaskell"
+    ],
+    "published": "2026-12-14T21:12:20Z",
+    "categories": [
+      "nucl-th",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.23329"
+  },
+  {
+    "arxiv_id": "2612.23276",
+    "title": "Exclusive and Diffractive Physics in e+p Collisions at the Electron-Ion Collider",
+    "abstract": "The measurement of exclusive and diffractive final states is an essential component of the Electron-Ion Collider physics program, providing access to the 3D partonic structure of the proton, the contribution of partonic orbital angular momentum to the proton spin, meson structure, and potential gluon saturation effects. This requires detectors along the hadron beamline to tag and reconstruct the outgoing scattered proton. Here, these detectors are briefly introduced and results from the ePIC Early Science Report for exclusive and diffractive e+p processes using the ePIC simulation framework are presented.",
+    "authors": [
+      "Alexander Jentsch"
+    ],
+    "published": "2026-12-14T20:14:12Z",
+    "categories": [
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.23276"
+  },
+  {
+    "arxiv_id": "2612.22809",
+    "title": "Is low-p_T, high-z quarkonium leptoproduction sensitive to TMDs or to GPDs?",
+    "abstract": "In several recent works, ``semi-inclusive'' J/psi leptoproduction at low transverse momentum has been proposed as the gluon analogue of light-hadron semi-inclusive deep-inelastic scattering (SIDIS), which is the reference process for quark TMDs. Such an extraction would, however, have to be carried out at high z, where the very large quasi-exclusive signal is located, whose exclusive part, with an intact nucleon, is sensitive to gluon GPDs. We discuss how both can be disentangled via their Q^2 spectrum, polarisation analyses or exclusivity cuts, and whether a joint theory description can be envisioned. We also review the terminology used for these reactions in the experimental and theoretical literature.",
+    "authors": [
+      "Chris A. Flett",
+      "Jean-Philippe Lansberg",
+      "Luca Maxia",
+      "Cristian Pisano",
+      "Samuel F. Romera",
+      "Pieter Taels",
+      "Charlotte Van Hulse"
+    ],
+    "published": "2026-12-14T17:59:08Z",
+    "categories": [
+      "hep-ph",
+      "hep-ex",
+      "nucl-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.22809"
+  },
+  {
+    "arxiv_id": "2612.22666",
+    "title": "Nuclear shapes: the Kumar-Cline lens",
+    "abstract": "We present a novel exact framework to calculate nuclear shape invariants for states with any total angular momentum, including half-integer values for odd-mass nuclei, in the laboratory frame of reference. Our approach does not involve summing over excited states, but calculating sum rules and expectation values of the quadrupole operator. Within this framework, we study various systems with the nuclear shell model. For $^{48}$Cr and the odd-mass $^{49}$Cr, our results reveal that their rotational bands are remarkably well described by a common shape up to the onset of backbending. Likewise, the coexisting deformed and superdeformed states in $^{40}$Ca are associated with a common shape across each band. These shapes are consistent with projected generator coordinate method (PGCM) calculations based on deformed Hartree-Fock-Bogoliubov intrinsic states. We also deal with the invariants of nuclei with vibrational spectra, taking $^{124}$Te as a test case, and we compute an octupole invariant for the first time, for the $^{40}$Ca ground state. For the $^{48}$Cr $2^+_1$ state, a comparison with the invariants computed by summing over intermediate states indicates that only a few states for each angular momentum, including odd values, are sufficient to obtain converged deformation parameters $β$ and $γ$.",
+    "authors": [
+      "Dorian Frycz",
+      "Alfredo Poves",
+      "Javier Menéndez"
+    ],
+    "published": "2026-12-14T16:47:58Z",
+    "categories": [
+      "nucl-th",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.22666"
+  },
+  {
+    "arxiv_id": "2612.22280",
+    "title": "Microscopic nucleon-nucleus optical potential and its application to deuteron-nucleus scattering",
+    "abstract": "[Background] The Watson multiple scattering theory provides a successful framework for constructing microscopic nucleon-nucleus optical potentials. While this approach has recently been extended to the $α$-nucleus case, the formulation of the theory for deuteron projectiles remains a distinct case that requires a dedicated treatment. [Purpose] In this work we assess the validity of microscopic nucleon-nucleus optical potentials when applied to deuteron-nucleus elastic scattering. Due to the weakly bound nature of the deuteron, the contribution of the breakup channel must be explicitly incorporated into the reaction dynamics. [Methods] We employ a three-body formulation based on the Alt, Grassberger, and Sandhas (AGS) equations to describe deuteron-nucleus scattering. The nucleon-target interaction potentials required as input for the AGS equations are derived microscopically from the Watson multiple scattering theory, truncated at the first order and assuming the impulse approximation. [Results] We performed calculations for deuteron elastic scattering off $^{12}$C and $^{16}$O targets at 200 MeV deuteron beam energy. We compared these results with those obtained using phenomenological nucleon-nucleus optical potentials. The calculated differential cross sections successfully reproduce the overall shape and magnitude of the experimental data. In the differential cross section, a slight overestimation of the data is observed past the first diffraction minimum, alongside an overestimation of the vector analyzing power $A_y$ at small scattering angles. [Conclusions] Combining the microscopic Watson optical potential with the AGS three-body framework provides a robust and highly predictive description of deuteron-induced reactions without empirical tuning. The discrepancies at specific angles suggest that further improvements of the microscopic potential should be included.",
+    "authors": [
+      "M. Vorabbi",
+      "A. Deltuva"
+    ],
+    "published": "2026-12-14T13:51:45Z",
+    "categories": [
+      "nucl-th",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.22280"
+  },
+  {
+    "arxiv_id": "2612.22122",
+    "title": "Cross-Section Measurement of the $\\mathrm{^{103}Rh(p,n)^{103}Pd}$ Reaction using Rhodium Targets and an 18 MeV Medical Cyclotron",
+    "abstract": "Palladium-103 ($\\mathrm{^{103}Pd}$) and its metastable decay product, rhodium-103m ($\\mathrm{^{103m}Rh}$), are desirable candidates for Targeted Radionuclide Therapy (TRT). The former undergoes Electron Capture (EC) with a half-life of 17 days, while the latter decays via Internal Transition (IT) with a half-life of 56 minutes. Conversion Electrons (CEs) and Auger Electrons (AEs) are emitted in both decays. Due to their short range in tissue, they are well suited for TRT. Several methods exist for producing $\\mathrm{^{103}Pd}$, and this study focuses on the proton-induced reaction $\\mathrm{^{103}Rh(p,n)^{103}Pd}$, which is well suited to hospital-based medical cyclotrons. Cross-section measurements were performed at the Bern Medical Cyclotron (BMC), which delivers an 18 MeV proton beam. The stacked foil technique was applied to irradiate multiple rhodium foils simultaneously. X-ray spectroscopy was then used to measure the decay of $\\mathrm{^{103m}Rh}$, which emits $γ$-rays at 39.75 keV. The calculated cross sections are in good agreement with the existing experimental nuclear data and theoretical models. The energy region near the threshold was explored in great detail. These results were made possible by novel analysis methods that accurately account for the effects of radioactive decay resulting from multiple irradiations that occurred over a period of eight days.",
+    "authors": [
+      "Samuel Juillerat",
+      "Gaia Dellepiane",
+      "Lars Eggimann",
+      "Jonathan W. Engle",
+      "Alexander Gottstein",
+      "Eva Kasanda",
+      "Isidre Mateu",
+      "Nicholas P. van der Meulen",
+      "Saverio Braccini"
+    ],
+    "published": "2026-12-14T12:27:07Z",
+    "categories": [
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.22122"
+  },
+  {
+    "arxiv_id": "2612.21289",
+    "title": "Relativistic Dynamics in Resolving the Neutron-Deuteron Analyzing-Power Puzzle",
+    "abstract": "The neutron analyzing power in low-energy neutron-deuteron scattering remains a long-standing challenge for \\textit{ab initio} calculations with high-precision two-nucleon interactions. To address this puzzle, we derive and solve a new relativistic three-body scattering equation that enables the first application of relativistic chiral two-nucleon interactions to the three-nucleon system. The resulting equation retains the Faddeev--AGS structure while consistently incorporating relativistic kinematics and dynamics throughout the scattering kernel. With the interaction constrained exclusively by two-nucleon observables, the predicted $A_y$ maxima at incident energies of 1.2, 2, 3, 5, and 10 MeV approach the data from LO through NLO to N$^2$LO, showing clear order-by-order convergence. At N$^2$LO, the maxima show little cutoff dependence and agree overall with experiment within the estimated uncertainties. The same interaction also yields triton binding energies close to the experimental value. Further analysis reveals that $A_y$ is particularly sensitive to recoil corrections in subleading two-pion exchanges. Truncating the corresponding amplitudes at first order in the inverse nucleon mass substantially reduces the predicted maxima even after refitting the contact couplings. Such relativistic effects, previously identified in other nuclear and hadronic systems, are expected to play an important role in other polarization observables.",
+    "authors": [
+      "Qing-Yu Zhai",
+      "Duo-Lun Ge",
+      "Jun-Xu Lu",
+      "Rui-Rui Xu",
+      "Ju-Jun Xie",
+      "Haozhao Liang",
+      "Li-Sheng Geng"
+    ],
+    "published": "2026-12-14T01:11:08Z",
+    "categories": [
+      "nucl-th",
+      "hep-ph",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.21289"
+  },
+  {
+    "arxiv_id": "2612.20178",
+    "title": "Heavy Flavor and Strange Hadron Production in $p+p$ Collisions at $\\sqrt{s}=200$ GeV with sPHENIX",
+    "abstract": "The sPHENIX experiment at RHIC, designed to study quark-gluon plasma produced in heavy ion collisions, has collected unprecedented samples of unbiased $p+p$ collisions at $\\sqrt{s}=200$ GeV using the streaming readout capabilities of its tracking detectors. During RHIC operations between 2023 and 2026, these capabilities enabled large minimum-bias datasets for precision measurements of strange and heavy-flavor hadron production in both small and large collision systems. These measurements provide insight into hadron formation and the interplay between soft and hard QCD processes. Studies of identified particle production, hadron yield ratios, and multiplicity-dependent observables are sensitive to color reconnection, co-mover interactions, and baryon enhancement. In the heavy-flavor sector, measurements of open charm and bottom production probe the hadronization of heavy quarks in a kinematic regime complementary to that explored at the LHC, providing important constraints on models of heavy-flavor production and fragmentation. This contribution presents the status and prospects of strange and heavy-flavor measurements in $p+p$ collisions with sPHENIX, including ongoing studies of strange hadron production and heavy-flavor hadron yield ratios. These datasets support future measurements of hadronization and QCD dynamics at RHIC and provide experience with data-taking and analysis techniques relevant to streaming readout at the Electron-Ion Collider.",
+    "authors": [
+      "Adeeb Saed",
+      "for the sPHENIX Collaboration"
+    ],
+    "published": "2026-12-12T18:44:58Z",
+    "categories": [
+      "nucl-ex",
+      "hep-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.20178"
+  },
+  {
+    "arxiv_id": "2612.19890",
+    "title": "From Nuclear Double Charge Exchange Reactions to Lepton Number Violating Electron Scattering",
+    "abstract": "As an independent probe for weak interactions causing Lepton Number Violations lepton double charge exchange (LDCE) reactions at accelerators are proposed, apparently and surprisingly never considered before. Theoretical concepts are discussed, merging into a second order approach incorporating beyond-the-standard model (BSM) physics by utilizing the Left-Right Symmetric Model. As a first application, total cross sections of $ΔL=-2$ ($e^-,e^+$) reactions on nuclear targets are estimated for beam energies up to several 100 GeV. Investigations of the largely unexplored rank-2 nuclear isotensor spectroscopy inherent to nuclear Double Beta Decay (DBD) with peripheral heavy ion double charge exchange (DCE) reactions are mentioned briefly",
+    "authors": [
+      "Horst Lenske"
+    ],
+    "published": "2026-12-12T11:50:16Z",
+    "categories": [
+      "nucl-th",
+      "hep-ph",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.19890"
+  },
+  {
+    "arxiv_id": "2612.19884",
+    "title": "Matching next-to-leading-order Color Glass Condensate to parton showers in forward $pA$ collisions",
+    "abstract": "We take a first step toward a next-to-leading-order (NLO) event generator for forward particle production in proton--nucleus collisions within the hybrid Color Glass Condensate framework. In the projectile-quark channel, comprising the Born and virtual contributions and the real $q\\to qg$ emission, we subtract the final-state collinear and double-parton-scattering singularities locally and absorb the rapidity logarithm into Balitsky--Kovchegov evolution. The one- and two-parton final-state contributions are separately finite. The resolved quark--gluon state is evaluated at the target momentum fraction it actually probes, and finite compensation terms ensure that the weights reproduce the NLO single-inclusive cross section. These weights are matched to the space-like and time-like showers of \\textsc{Pythia}~8 in the spirit of the MC@NLO method, so that the fixed-order NLO result is recovered at $\\mathcal{O}(α_s)$ without double counting. Radiation from the target side is generated by a backward parton-branching shower built on the dipole gluon distribution, and hadronization is performed with the Lund string model. A single event sample thus provides single-inclusive hadron spectra at NLO plus parton-shower accuracy, together with dihadron correlations at leading order with parton-shower corrections for all azimuthal separations, including the pedestal from double-parton scattering. The large logarithms that can drive fixed-order NLO results negative are resummed by the shower, and the matched single-inclusive spectrum remains positive over the full transverse-momentum range considered. In a first application at $\\sqrt{s_{NN}}=5.36$~TeV, we find a suppression of the away-side dihadron peak from proton to lead targets, comparable to that of an improved-TMD calculation with Sudakov resummation in the same channel.",
+    "authors": [
+      "Si-Wei Dai",
+      "Haowu Duan",
+      "Qi Wang",
+      "Shu-Yi Wei",
+      "Cong Yi",
+      "Wenbin Zhao"
+    ],
+    "published": "2026-12-12T11:44:23Z",
+    "categories": [
+      "hep-ph",
+      "hep-th",
+      "nucl-ex",
+      "nucl-th"
+    ],
+    "url": "https://arxiv.org/abs/2612.19884"
+  },
+  {
+    "arxiv_id": "2612.19874",
+    "title": "Compilation of $Σ$-Hyperon Production Cross Sections in the $(π, K^+)$ Reaction Measured with SKS at J-PARC",
+    "abstract": "We present a compilation of $Σ$-hyperon production cross sections measured in the $(π,K^+)$ reaction, $π^+ p \\rightarrow K^+ Σ^+$ and $π^- p \\rightarrow K^+ Σ^-$, with Superconducting Kaon Spectrometer (SKS) at the J-PARC K1.8 beam line. The compilation is based on information available in refereed journal articles, doctoral theses, and original analysis records and numerical data files associated with these measurements. It includes previously unpublished numerical datasets recovered from original analysis records, as well as CM-frame differential cross sections derived through point-by-point transformation of laboratory-frame data.",
+    "authors": [
+      "Mifuyu Ukai",
+      "Ryotaro Honda",
+      "Yudai Ichikawa",
+      "Manabu Moritsu",
+      "Kotaro Shirotori",
+      "Hitoshi Sugimura",
+      "Tomonori Takahashi",
+      "Toshiyuki Takahashi",
+      "Takeshi O. Yamamoto"
+    ],
+    "published": "2026-12-12T11:32:54Z",
+    "categories": [
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.19874"
+  },
+  {
+    "arxiv_id": "2612.19866",
+    "title": "Nuclear charge radius predictions using anisotropic kernel ridge regression with odd-even effects",
+    "abstract": "An anisotropic kernel ridge regression approach incorporating odd-even effects (AKRRoe) is developed and applied to the prediction of nuclear charge radii by learning the residuals of the Weizsäcker-Skyrme (WS) model WS$^\\ast$ and the relativistic continuum Hartree-Bogoliubov (RCHB) theory. The hyperparameters are optimized by leave-one-out cross-validation using 1014 experimental charge radii with $Z\\ge8$. Compared with the original KRR, the root-mean-square (rms) deviations are reduced from 0.0155 to 0.0083~fm for WS$^\\ast$ and from 0.0157 to 0.0079~fm for RCHB. The dependence of the charge radius predictions on the adopted regularization strengths $λ$ and $λ_{\\mathrm{oe}}$ is investigated. To compare the performance of different KRR methods in describing fine structures of charge radii, we examine both the charge radii and the odd-even staggering in the Ca isotopes and the $N=94$ isotones. We also assess the extrapolation capability of AKRRoe. The results show that AKRRoe has a clear advantage over KRR and KRRoe in global accuracy and extrapolation performance, making it a promising tool for nuclear charge radius prediction.",
+    "authors": [
+      "Huan-Yu Zhang",
+      "Rui Jing",
+      "Zhen-Hua Zhang",
+      "Xin-Hui Wu"
+    ],
+    "published": "2026-12-12T11:21:16Z",
+    "categories": [
+      "nucl-th",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.19866"
+  },
+  {
+    "arxiv_id": "2612.18869",
+    "title": "Design and fabrication of a low energy recoil tracker (ALERT) for the CLAS12 spectrometer at Jefferson Laboratory",
+    "abstract": "A low energy recoil tracker (ALERT) was developed to detect low-energy nuclear fragments in the center of the CLAS12 spectrometer at Jefferson Laboratory. ALERT is composed of a hyperbolic drift chamber and a time-of-flight scintillator array, enabling precise tracking and particle identification while minimizing pile-up effects. The AHDC is made of aluminum wires arranged in 21 layers with a stereo angle. The ATOF system, composed of plastic scintillators, provides time-of-flight and energy loss measurements, to obtain precise particle identification. The mechanical design ensures structural integrity and minimal material interference. This article details the design of the detector and lays out the mechanical studies, gas simulations, prototyping, and beam test that validated this design. Then, we present the assembly procedures and the final mechanical performances of the detector.",
+    "authors": [
+      "Julien Bettane",
+      "Lucien Causse",
+      "Gabriel Charles",
+      "Thomas O'Connor",
+      "Whitney Armstrong",
+      "Raphaël Dupré",
+      "Nathan Baltzell",
+      "Martine Bony",
+      "Amal Contamine",
+      "Gail Dodge",
+      "Mathieu Ehrhart",
+      "Christian Fayard",
+      "Carlos Domingues Goncalves",
+      "Kawtar Hafidi",
+      "Mohammad Hattawy",
+      "Thierry Hourat",
+      "Miktat Imre",
+      "Frédéric Jouve",
+      "Henry Klest",
+      "Sangbaek Lee",
+      "Corentin Levard",
+      "Irakli Mandjavidze",
+      "Bernard Mathon",
+      "Marc McMullen",
+      "Marie-Lise Mercier",
+      "Zein-Eddine Meziani",
+      "Robert Miller",
+      "Katia Mocellin",
+      "Sébastien Olmo",
+      "Mathieu Ouillon",
+      "Michael Paolone",
+      "Noémie Pilleux",
+      "Viktoriya Sergeyeva",
+      "Stepan Stepanyan",
+      "Félix Touchte-Codjo",
+      "Rong Wang",
+      "Zhiwan Xu"
+    ],
+    "published": "2026-12-11T17:21:02Z",
+    "categories": [
+      "physics.ins-det",
+      "nucl-ex"
+    ],
+    "url": "https://arxiv.org/abs/2612.18869"
   }
 ]
