@@ -57,8 +57,20 @@ const recentMatches = papersForGap(
   <div class="meta" style="margin-bottom:1.5rem;">
     <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
     <span class="badge {gap.data.status}">{gap.data.status}</span>
+    {gap.data.verified ? (
+      <span class="badge verified" title="Curator checked against cited papers">verified</span>
+    ) : (
+      <span class="badge unverified" title="Community submission, not yet reviewed">unreviewed</span>
+    )}
     <span>difficulty {gap.data.difficulty}/5</span>
   </div>
+
+  {!gap.data.verified && (
+    <p class="meta" style="margin-bottom:1rem;color:#8a6a00;">
+      This gap was submitted by the community and has not yet been reviewed
+      against the cited papers. Treat it as a lead, not a curated entry.
+    </p>
+  )}
 
   <article><Content /></article>
 

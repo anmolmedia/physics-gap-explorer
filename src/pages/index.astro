@@ -17,14 +17,16 @@ for (const g of gaps) {
 const allTags = [...tagCounts.entries()].sort(
   (a, b) => b[1] - a[1] || a[0].localeCompare(b[0])
 );
+
+const verifiedCount = gaps.filter((g) => g.data.verified).length;
 ---
 
 <Base title="Physics Gap Explorer">
   <h1>Physics Gap Explorer</h1>
   <p>
     Curated research gaps in condensed matter physics, with an honest
-    time estimate for each. Filter by time budget, status, or subfield tag.
-    ({gaps.length} gaps listed.)
+    time estimate for each. {gaps.length} gaps ({verifiedCount} curator-verified).
+    Filter by time budget, status, or subfield tag.
   </p>
 
   <div class="filters">
@@ -44,6 +46,11 @@ const allTags = [...tagCounts.entries()].sort(
       <option value="open">Open</option>
       <option value="contested">Contested</option>
       <option value="partially-solved">Partially solved</option>
+    </select>
+    <select id="verified-filter">
+      <option value="">Verified or not</option>
+      <option value="verified">Verified only</option>
+      <option value="unverified">Unverified only</option>
     </select>
   </div>
 
@@ -65,6 +72,7 @@ const allTags = [...tagCounts.entries()].sort(
         data-id={gap.id}
         data-time={gap.data.time_budget}
         data-status={gap.data.status}
+        data-verified={String(gap.data.verified)}
         data-tags={gap.data.tags.join(',')}
         data-text={`${gap.data.title} ${gap.data.tags.join(' ')}`.toLowerCase()}
       >
@@ -72,6 +80,11 @@ const allTags = [...tagCounts.entries()].sort(
         <div class="meta">
           <span class="badge {gap.data.time_budget}">{gap.data.time_budget}</span>
           <span class="badge {gap.data.status}">{gap.data.status}</span>
+          {gap.data.verified ? (
+            <span class="badge verified" title="Curator checked against cited papers">verified</span>
+          ) : (
+            <span class="badge unverified" title="Submitted by the community, not yet reviewed">unreviewed</span>
+          )}
           <span>difficulty {gap.data.difficulty}/5</span>
         </div>
         {gap.data.tags.length > 0 && (
@@ -95,6 +108,7 @@ const allTags = [...tagCounts.entries()].sort(
   const search = document.getElementById('search') as HTMLInputElement;
   const timeFilter = document.getElementById('time-filter') as HTMLSelectElement;
   const statusFilter = document.getElementById('status-filter') as HTMLSelectElement;
+  const verifiedFilter = document.getElementById('verified-filter') as HTMLSelectElement;
   const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>('.gap-card'));
   const empty = document.getElementById('empty')!;
   const tagPills = Array.from(document.querySelectorAll<HTMLButtonElement>('.tag-filter-pill'));
@@ -109,6 +123,7 @@ const allTags = [...tagCounts.entries()].sort(
     const q = search.value.trim().toLowerCase();
     const t = timeFilter.value;
     const s = statusFilter.value;
+    const v = verifiedFilter.value;
     let shown = 0;
 
     for (const card of cards) {
@@ -122,8 +137,10 @@ const allTags = [...tagCounts.entries()].sort(
       const okStatus = !s || card.dataset.status === s;
       const tags = (card.dataset.tags || '').split(',').filter(Boolean);
       const okTag = !activeTag || tags.includes(activeTag);
+      const isVerified = card.dataset.verified === 'true';
+      const okVerified = !v || (v === 'verified' ? isVerified : !isVerified);
 
-      const visible = okText && okTime && okStatus && okTag;
+      const visible = okText && okTime && okStatus && okTag && okVerified;
       card.style.display = visible ? '' : 'none';
       if (visible) shown++;
     }
@@ -148,25 +165,21 @@ const allTags = [...tagCounts.entries()].sort(
 
   async function runSearch(q: string) {
     const my = ++token;
-
     if (!q || !pagefind) {
       fullTextIds = null;
       applyFilters();
       return;
     }
-
     try {
       const res = await pagefind.search(q);
       const results = (res?.results || []).slice(0, 100);
       const datas = await Promise.all(results.map((r: any) => r.data()));
       if (my !== token) return;
-
       const ids = new Set<string>();
       for (const d of datas) {
         const m = String(d.url || '').match(/\/gaps\/([^/]+)\/?$/);
         if (m) ids.add(m[1]);
       }
-
       fullTextIds = ids;
       applyFilters();
     } catch {
@@ -191,7 +204,7 @@ const allTags = [...tagCounts.entries()].sort(
     window.clearTimeout(debounceId);
     debounceId = window.setTimeout(() => runSearch(search.value.trim()), 150);
   });
-
   timeFilter.addEventListener('change', applyFilters);
   statusFilter.addEventListener('change', applyFilters);
+  verifiedFilter.addEventListener('change', applyFilters);
 </script>

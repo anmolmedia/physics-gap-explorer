@@ -19,6 +19,7 @@ const gaps = defineCollection({
     time_budget: z.enum(['weekend', 'semester', 'thesis']),
     difficulty: z.number().min(1).max(5),
     status: z.enum(['open', 'contested', 'partially-solved']).default('open'),
+    verified: z.boolean().default(true),
     evidence_papers: z
       .array(
         z.object({

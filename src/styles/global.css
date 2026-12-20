@@ -265,3 +265,14 @@ footer a { color: var(--accent); }
   text-decoration: none;
 }
 .tools-table a:hover { text-decoration: underline; }
+
+.badge.verified {
+  background: #e6f0ea;
+  border-color: #a7d8b5;
+  color: #1b5e20;
+}
+.badge.unverified {
+  background: #fff4e0;
+  border-color: #f0c674;
+  color: #8a6a00;
+}

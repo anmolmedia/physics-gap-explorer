@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const year = new Date().getFullYear();
+---
+
+<Base title="About">
+  <h1>About Physics Gap Explorer</h1>
+
+  <p>
+    Physics Gap Explorer is a curated map of open research gaps in condensed
+    matter physics, written for undergraduates who want a concrete starting
+    point for a first research project.
+  </p>
+
+  <h2>What is a "gap"?</h2>
+  <p>
+    A gap is a specific limitation, contradiction, or open question in the
+    current literature. Each entry:
+  </p>
+  <ul>
+    <li>states the gap in plain language,</li>
+    <li>cites at least one paper that motivates it,</li>
+    <li>gives a concrete, time-bounded project an undergraduate can do,</li>
+    <li>names the tools and benchmarks needed to start.</li>
+  </ul>
+
+  <h2>What this is <em>not</em></h2>
+  <ul>
+    <li><strong>Not a comprehensive literature review.</strong> 25 gaps do not cover condensed matter.</li>
+    <li><strong>Not a peer-reviewed resource.</strong> Curator-verified entries are checked against their cited papers, but nothing here has been refereed.</li>
+    <li><strong>Not a prescription.</strong> A gap listed here means "the field has not solved this", not "you must work on this".</li>
+  </ul>
+
+  <h2>How entries are made</h2>
+  <p>
+    Entries come from two sources:
+  </p>
+  <ul>
+    <li>
+      <strong>Curated entries</strong> — written and checked by the maintainer
+      against the cited papers. Each one is marked <span class="badge verified">verified</span>.
+    </li>
+    <li>
+      <strong>Community submissions</strong> — anyone can submit a gap via the
+      <a href={`${base}contribute/`}>Contribute</a> page. Submissions start as
+      <span class="badge unverified">unreviewed</span> and are marked verified
+      after a maintainer checks them against the cited papers.
+    </li>
+  </ul>
+  <p>
+    "Verified" means <em>checked against the cited papers by a curator</em>. It
+    does not mean the gap is universally agreed to be open — that is rarely
+    true in active fields.
+  </p>
+
+  <h2>Data sources</h2>
+  <ul>
+    <li><strong>arXiv</strong> (via the official API) — daily ingestion of recent condensed matter papers.</li>
+    <li><strong>Open Physics Problems</strong> — public list of open problems in physics, used as a seed for gap topics.</li>
+    <li><strong>Hand curation</strong> — the gap body text, entry steps, and time estimates.</li>
+  </ul>
+  <p>
+    The site is a static build: no analytics, no tracking, no accounts. Everything
+    is public and lives in the
+    <a href="https://github.com/anmolmedia/physics-gap-explorer" target="_blank" rel="noopener">GitHub repository</a>.
+  </p>
+
+  <h2>How to cite</h2>
+  <p>If you use this resource in a course project, report, or paper:</p>
+  <pre><code>@misc{physicsgapexplorer,
+  author       = {{Physics Gap Explorer Contributors}},
+  title        = {Physics Gap Explorer: A curated map of research gaps for undergraduates},
+  year         = {2026},
+  howpublished = {\url{https://anmolmedia.github.io/physics-gap-explorer/}},
+  note         = {Accessed: 2026}
+}</code></pre>
+
+  <h2>Corrections and feedback</h2>
+  <p>
+    If an entry is wrong, out of date, or missing an important paper, please
+    open an issue or a pull request on
+    <a href="https://github.com/anmolmedia/physics-gap-explorer" target="_blank" rel="noopener">GitHub</a>.
+    The site improves in proportion to how many people push back on it.
+  </p>
+
+  <p style="color:var(--muted);font-size:0.9rem;margin-top:2rem;">
+    Built with Astro · hosted on GitHub Pages · data from arXiv · © {year}
+  </p>
+</Base>

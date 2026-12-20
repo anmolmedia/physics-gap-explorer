@@ -14,6 +14,12 @@ const REPO = 'anmolmedia/physics-gap-explorer';
     <em>Propose new file</em>. (A GitHub account is required; if you don't have
     write access, GitHub will fork automatically.)
   </p>
+  <p style="color:var(--muted);font-size:0.92rem;">
+    Submissions start as <span class="badge unverified">unreviewed</span>.
+    A maintainer marks them <span class="badge verified">verified</span> after
+    checking them against the cited papers. See the
+    <a href={`${base}about/`}>About page</a> for what "verified" means.
+  </p>
 
   <form id="gap-form" class="gap-form">
     <label>Title
@@ -41,7 +47,7 @@ const REPO = 'anmolmedia/physics-gap-explorer';
     </div>
 
     <label>Tags (comma-separated)
-      <input id="f-tags" type="text" placeholder="ss... e.g. ssh-model, disorder, tight-binding" />
+      <input id="f-tags" type="text" placeholder="e.g. ssh-model, disorder, tight-binding" />
     </label>
 
     <fieldset>
@@ -86,7 +92,6 @@ const REPO = 'anmolmedia/physics-gap-explorer';
 
 <script>
   const REPO = 'anmolmedia/physics-gap-explorer';
-
   const $ = (id: string) => document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement;
 
   function slugify(s: string): string {
@@ -128,6 +133,7 @@ const REPO = 'anmolmedia/physics-gap-explorer';
       `time_budget: ${time}`,
       `difficulty: ${difficulty}`,
       `status: ${status}`,
+      'verified: false',
       'evidence_papers:',
       ...papers.map(p => {
         const lines = [`  - title: ${q(p.title)}`];
